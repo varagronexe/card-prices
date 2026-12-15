@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><title>ราคาการ์ดวันพีซ</title>
+<meta name="description" content="ช่วยคนขายการ์ด One Piece ตัดสินใจว่าควรซื้อเท่าไรและตั้งขายเท่าไร">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;600&family=Kanit:wght@600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1719);--ink:light-dark(#0d2125,#eef5f5);--mute:light-dark(#4d6468,#a3b8bb);--line:light-dark(#d3dfe0,#28393c);--soft:light-dark(#eef5f4,#132427);--sea:#063b45;--up:light-dark(#1f6fd0,#5ba6f5);--down:light-dark(#c4471a,#f58a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Anuphan,"Noto Sans Thai","Leelawadee UI",Thonburi,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Kanit,Anuphan,"Noto Sans Thai",sans-serif;margin:0;line-height:1.3}h2{font-size:24px}h3{font-size:18px}p{margin:0}a{color:inherit}
+.w{max-width:1120px;margin:auto;padding-inline:max(16px,4vw)}.m{color:var(--mute);font-size:14px}.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+button,input,select{font:inherit;color:inherit;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:6px 12px;width:100%}button{width:auto;cursor:pointer;font-weight:600}.k{background:var(--sea);color:#fff;border-color:var(--sea)}.t{border:0;background:none;text-decoration:underline;text-underline-offset:3px;padding:6px 8px}
+label{display:block;font-size:14px;color:var(--mute)}label>*{font-size:16px;color:var(--ink)}:focus-visible{outline:3px solid var(--up);outline-offset:2px}[hidden]{display:none!important}section{padding-block:28px}
+.up{color:var(--up)}.down{color:var(--down)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--sea);color:#fff}header .m{color:#bcd6d8}.hd{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;padding-block:12px}.hd b{font:600 18px Kanit,sans-serif}nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;max-width:100%}nav button{flex:none;padding-inline:10px}@media(max-width:480px){nav{margin:0;width:100%;justify-content:space-between;gap:0}nav button{padding-inline:7px;font-size:15px}}nav button{background:none;border:0;color:#fff}nav [aria-current=page]{background:#fff;color:var(--sea)}
+h1{font-size:clamp(27px,4.4vw,42px);max-width:22em;margin-top:18px}#sets{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px 30px;padding-block:24px 30px}#sets svg{display:block;width:100%;height:120px;margin-top:6px}#sets .big{font-size:24px;font-weight:600}
+#sets h3{font-size:16px}@media(max-width:480px){#sets{gap:14px}}
+#al{background:var(--soft);padding-block:12px}
+</style>
+<header><div class="w"><div class="hd"><b>ราคาการ์ดวันพีซ</b><nav id="nav" aria-label="หน้า"><button data-v="buy">ซื้อดีไหม</button><button data-v="deck">จัดเด็ค</button><button data-v="mk">ตลาด</button><button data-v="my">ของฉัน</button><button data-v="nw">ของใหม่</button></nav></div>
+<div id="hero" hidden><h1 id="find">กำลังโหลดราคาล่าสุด</h1><p class="m" id="asof"></p><div id="sets"></div></div></div></header>
+<div id="al" hidden><div class="w" id="alt" role="status"></div></div>
+<main class="w">
+<style>
+.dk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px 44px;margin-top:16px;align-items:start}.dk form{margin:0;grid-template-columns:1fr 1fr}.dk .wide{grid-column:1/-1}
+.ans{background:var(--sea);color:#fff;border-radius:10px;padding:22px 24px}.ans .m{color:#bcd6d8}.ans h2{font-size:28px}.ans .ps{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;margin-top:18px}.ans .ps b{display:block;font-size:30px;line-height:1.25}.ans .ps div:first-child b{font-size:38px}
+.sc{margin-top:18px}.sc div{display:grid;grid-template-columns:minmax(0,1fr) auto 104px;gap:14px;border-top:1px solid var(--line);padding:9px 0}.sc b{text-align:right}details.cf{grid-column:1/-1;border-top:1px solid var(--line)}details.cf summary{cursor:pointer;padding:12px 0;font-weight:600}details.cf>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.al2{border:2px solid var(--down);border-radius:8px;padding:10px 14px;margin-top:14px}textarea{font:15px/1.6 ui-monospace,Consolas,monospace;color:inherit;width:100%;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px}
+.dl{display:grid;grid-template-columns:44px minmax(0,1fr) 110px 90px;gap:4px 14px;align-items:center;border-top:1px solid var(--line);padding:9px 0}
+@media(max-width:760px){.dk{grid-template-columns:minmax(0,1fr)}.ans{padding:18px}.ans .ps b{font-size:24px}.ans .ps div:first-child b{font-size:30px}}
+</style>
+<datalist id="dls"></datalist>
+<div id="buy"><section><h2>ใบนี้ควรซื้อไหม</h2><p class="m">เลือกการ์ด ใส่ราคาที่เขาเสนอ แล้วดูว่าซื้อได้ไม่เกินเท่าไรและควรตั้งขายเท่าไร</p>
+<div class="dk"><form id="bf"><label class="wide">การ์ดหรือกล่อง<input id="bc" list="dls" placeholder="พิมพ์เลขหรือชื่อ เช่น OP18-118" autocomplete="off"></label><label class="wide">เขาขายให้เราใบละ (บาท)<input id="bo" type="number" min="0" step="any" inputmode="decimal"></label>
+<details class="cf" open><summary>ต้นทุนการขายของฉัน</summary><div><label>กำไรที่อยากได้ (% ของราคาขาย)<input id="s_mar" type="number" min="0" max="90" step="any" inputmode="decimal"></label><label>ค่าธรรมเนียมช่องทาง (%)<input id="s_fee" type="number" min="0" max="60" step="any" inputmode="decimal"></label><label>ค่าส่งและแพ็กที่เราออก (บาท)<input id="s_ship" type="number" min="0" step="any" inputmode="decimal"></label><label>ราคาไทยเทียบตลาดสหรัฐฯ (%)<input id="s_th" type="number" min="10" max="300" step="any" inputmode="decimal"></label></div><p class="m" style="padding:10px 0">ถ้าในกลุ่มไทยขายกันถูกกว่าราคากลาง ให้ลดช่องสุดท้าย เช่น 85</p></details></form>
+<div><div class="ans" id="ans" role="status"></div><div id="why"></div></div></div></section></div>
+<div id="deck" hidden><section><h2>จัดเด็คขาย ควรตั้งราคาเท่าไร</h2><p class="m">วางรายการการ์ด บรรทัดละแบบ เช่น 4 OP18-084 แอปเลือกเวอร์ชันที่ถูกที่สุดให้</p>
+<div class="dk"><form id="df" onsubmit="return false"><label class="wide">รายการการ์ด<textarea id="dt" rows="16" spellcheck="false"></textarea></label><p class="m wide" id="dsrc">ตัวอย่าง: เด็ค Saint Gunko ที่ 1 งาน Kissimmee Regionals 13 ธ.ค. ผู้แข่ง 1,024 คน จาก <a href="https://optcgdeckexplorer.com/leaders/OP18-060/">OPTCG Deck Explorer</a></p><label>ราคาขั้นต่ำต่อใบ (บาท)<input id="s_min" type="number" min="0" step="any" inputmode="decimal"></label><label>ค่าแรงจัดและซอง (บาท)<input id="s_lab" type="number" min="0" step="any" inputmode="decimal"></label><p class="m wide">การ์ดธรรมดาในตลาดสหรัฐฯ เหลือใบละไม่กี่บาท จึงมีช่องราคาขั้นต่ำให้ตรงกับที่หาซื้อได้จริงในไทย กำไร ค่าธรรมเนียม และค่าส่งใช้ค่าจากหน้าซื้อดีไหม</p></form>
+<div><div class="ans" id="da" role="status"></div><div id="dw"></div><div id="dr" style="margin-top:18px"></div></div></div></section></div>
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px 48px}.two ul{list-style:none;margin:8px 0 0;padding:0}.two li{display:flex;gap:14px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:9px 0}.two li b{display:block}.two li .r{flex:none}.two li .r b{font-size:18px}
+.fl{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:12px;margin:14px 0}.c{display:grid;grid-template-columns:minmax(0,1fr) 120px 130px auto;gap:4px 18px;align-items:center;border-top:1px solid var(--line);padding:12px 0}.c b{display:block}.r{text-align:right}
+@media(max-width:640px){.fl{grid-template-columns:1fr 1fr}.fl>:first-child{grid-column:1/-1}.c{grid-template-columns:minmax(0,1fr) auto}.c>:nth-child(1){grid-column:1/-1}.c>:nth-child(2),.c>:nth-child(3){text-align:left}.c>:nth-child(3){grid-column:1}.c>:nth-child(4){grid-column:2;grid-row:2/4}}
+</style>
+<div id="mk" hidden><section><h2>ขยับแรงในสัปดาห์นี้</h2><div class="two" style="margin-top:14px"><div><h3>ขึ้น</h3><ul id="ups"></ul></div><div><h3>ลง</h3><ul id="dns"></ul></div></div></section>
+<section><h2>ราคาการ์ดและกล่อง</h2><div class="fl"><label>ค้นหา<input id="q" type="search" placeholder="ชื่อหรือเลขการ์ด"></label><label>ชุด<select id="fs"><option value="">ทุกชุด</option></select></label><label>ประเภท<select id="fk"><option value="">ทั้งหมด</option><option value="card">การ์ดเดี่ยว</option><option value="sealed">กล่องและซอง</option></select></label><label>เรียงตาม<select id="so"><option value="p">ราคาสูงสุด</option><option value="u">ขึ้นมากสุด</option><option value="d">ลงมากสุด</option></select></label></div><p class="m" id="cnt"></p><div id="list" style="margin-top:8px"></div></section></div>
+<style>
+#tot{display:flex;flex-wrap:wrap;gap:14px 40px;margin:16px 0}#tot b{display:block;font-size:30px;line-height:1.25}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;align-items:end;margin-top:12px}
+.o{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr)) auto;gap:6px 18px;align-items:center;border-top:1px solid var(--line);padding:12px 0}.o b{display:block}
+@media(max-width:640px){.o{grid-template-columns:repeat(3,minmax(0,1fr))}.o>:first-child,.o>:last-child{grid-column:1/-1}.o>:last-child{margin-left:-8px}}
+</style>
+<div id="my" hidden><section><h2>ของที่ถืออยู่</h2><p class="m" id="sam">สามรายการนี้เป็นตัวอย่าง ราคาที่ซื้อสมมติขึ้น <button class="t" id="clr">ล้างแล้วใส่ของฉัน</button></p><div id="tot"></div><div id="own"></div></section>
+<section><h3 id="ft">เพิ่มการ์ด</h3><form id="f"><label>การ์ด<input id="fi" list="dls" autocomplete="off" required placeholder="เลือกจากรายการ หรือพิมพ์ชื่อเอง"></label><input id="fn" hidden><label id="lp" hidden>ราคาตอนนี้ (บาท)<input id="fv" type="number" min="0" step="any" inputmode="decimal"></label><label>จำนวนใบ<input id="fq" type="number" min="1" step="1" value="1" required inputmode="numeric"></label><label>ซื้อมาใบละ (บาท)<input id="fp" type="number" min="0" step="any" required inputmode="decimal"></label><label>เตือนเมื่อ<select id="fa"><option value="">ไม่เตือน</option><option value="up">ขึ้นถึง</option><option value="dn">ลงถึง</option></select></label><label id="lt" hidden>ราคาเตือน (บาท)<input id="fx" type="number" min="0" step="any" inputmode="decimal"></label><button class="k">บันทึก</button></form>
+<p class="m" style="margin-top:10px">เก็บไว้ในเบราว์เซอร์เครื่องนี้ คำเตือนจะขึ้นเมื่อเปิดหน้านี้ ราคาตลาดคือการ์ดสภาพทั่วไปที่ไม่ได้เกรด</p></section></div>
+<div id="nw" hidden><section><h2>ของใหม่ที่กำลังเข้า</h2><p class="m">วันวางขายฉบับภาษาอังกฤษจาก Bandai ร้านในไทยอาจได้ของคนละวัน</p><div id="rel" style="margin-top:14px"></div></section></div>
+</main>
+<footer style="border-top:1px solid var(--line);margin-top:20px;padding-block:18px 90px"><div class="w m"><label style="max-width:220px;margin-bottom:14px">1 ดอลลาร์ = กี่บาท<input id="rate" type="number" min="1" step="any" inputmode="decimal"></label><p>ราคา: TCGplayer market price ผ่าน <a href="https://tcgcsv.com">TCGCSV</a> และ <a href="https://optcgapi.com/">OPTCG API</a> ราคาย้อนหลังจาก <a href="https://nerdsnack.com/?p=14098">NerdSnack</a> (ราคาก่อน 14 ธ.ค.) · วันวางขาย: <a href="https://en.onepiece-cardgame.com/products/">เว็บทางการ</a> · ราคาเป็นตลาดสหรัฐฯ ฉบับภาษาอังกฤษ ราคาซื้อขายในไทยอาจต่างไป</p><p>หน้านี้ทำโดยแฟน ไม่เกี่ยวข้องกับ Bandai หรือ TCGplayer และไม่ใช่คำแนะนำการลงทุน</p></div></footer>
+<style>#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:8px;padding:4px 6px 4px 16px;display:flex;gap:8px;align-items:center;max-width:calc(100vw - 32px)}#toast button{color:inherit}</style>
+<div id="toast" role="status" hidden><span id="tm"></span><button class="t" id="un">เลิกทำ</button></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),KEY='opcards1';
+const D=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},days=(a,b)=>Math.round((D(b)-D(a))/864e5),T=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')},dn=(s,y)=>D(s).toLocaleDateString('th-TH',{day:'numeric',month:'short',...(y?{year:'2-digit'}:{})});
+const B=n=>'฿'+Math.round(Math.abs(n)).toLocaleString('en-US'),U=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),P=n=>(n>0?'+':n<0?'−':'')+Math.abs(n).toFixed(Math.abs(n)<10&&Math.abs(n)>=.05&&n%1?1:0)+'%';
+const SD={mar:20,fee:8,ship:40,th:100,min:5,lab:100},KS=Object.keys(SD);
+let db,me={items:[],rate:null,next:1,sample:false},view='buy',ed=null,last=null,tm,lim=40,man={},cur=null;
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.items))me=o}catch(e){}
+me.s={...SD,...me.s};const had=me.items.length||me.next>1;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(me))}catch(e){$('tm').textContent='เบราว์เซอร์นี้ไม่ยอมเก็บข้อมูล'}};
+const it=id=>db.by.get(String(id)),usd=i=>i.m,rate=()=>me.rate||db.rate;
+function ch(i){const o=i.h.filter(x=>{const n=days(x[0],i.d);return n>=6&&n<=10}).at(-1);if(o)return{v:(i.m/o[1]-1)*100,w:1,o:o[1]};const c=db.c7?.[i.id];return c!=null&&i.d=='2026-12-14'?{v:c,w:1}:null}
+const shelf=i=>i.num.startsWith(i.set)?'':' · ออกในชุด '+i.set;
+const nm=i=>`<b>${esc(i.n)}</b><span class="m">${esc([i.num||i.set,i.r].filter(Boolean).join(' · ')+(i.num?shelf(i):''))}</span>`;
+const lab=i=>i.lab||[i.num||i.set,i.n].join(' ');
+const tag=i=>{const c=ch(i);if(!c)return'<span class="m">ยังไม่มีราคาย้อนหลัง</span>';const l=c.v>=5?'ขาขึ้นใน 7 วัน':c.v<=-5?'ขาลงใน 7 วัน':'ทรงตัวใน 7 วัน';return`<b class="n ${c.v>0?'up':c.v<0?'down':''}">${c.v>0?'▲ ':c.v<0?'▼ ':''}${P(c.v)}</b><span class="m">${l}</span>`};
+const nice=n=>{const k=n<100?5:n<1000?10:n<10000?50:100;return Math.max(5,Math.round(n/k)*k)},thb=u=>u*rate()*me.s.th/100;
+const find=v=>db.lab.get(v.trim())||db.items.find(i=>i.num&&i.num.toLowerCase()==v.trim().toLowerCase())||null;
+function buy(){const i=cur=find($('bc').value),S=me.s,A=$('ans'),W=$('why');
+if(!i){A.innerHTML=`<h2>${$('bc').value?'ไม่พบการ์ดนี้':'เลือกการ์ดก่อน'}</h2><p class="m">${$('bc').value?`ตอนนี้มีข้อมูล ${db.sets.map(s=>s.id).join(' ')} ลองพิมพ์เลขการ์ด`:'พิมพ์เลขหรือชื่อในช่องด้านข้าง'}</p>`;W.innerHTML='';return}
+if(i.m==null){A.innerHTML='<h2>ยังไม่มีราคากลาง</h2><p class="m">ใบนี้ยังไม่มียอดขายพอจะคิดราคา</p>';W.innerHTML='';return}
+const sell=nice(thb(i.m)),net=x=>x*(1-S.fee/100)-S.ship,mx=Math.floor(net(sell)-sell*S.mar/100),be=net(sell),of=$('bo').value===''?null:+$('bo').value,c=ch(i),wk=i.m>=5&&i.l&&i.l<i.m*.65,dwn=c&&c.v<=-10,fut=dwn?sell*(1+Math.max(-50,c.v)/100):sell,fast=i.l&&i.l<i.m&&i.m>=1?nice(thb(i.l)):null;
+let h,t;if(mx<=0){h='ใบนี้ขายเดี่ยวไม่คุ้ม';t='ราคาขายไม่พอค่าส่งกับกำไรที่ตั้งไว้ ขายรวมเป็นชุดหรือใส่ในเด็คดีกว่า'}
+else if(of==null){h=`ซื้อได้ไม่เกิน ${B(mx)}`;t='ใส่ราคาที่เขาเสนอเพื่อดูว่าควรซื้อไหม'}
+else if(of>be){h='ไม่ควรซื้อ';t=`ราคานี้ขายแล้วขาดทุน ต้องต่อให้เหลือไม่เกิน ${B(mx)}`}
+else if(of>mx){h=`ต่อราคาให้เหลือ ${B(mx)}`;t='ซื้อราคานี้ไม่ขาดทุน แต่กำไรน้อยกว่าที่ตั้งไว้'}
+else if(dwn&&net(fut)<of){h='ซื้อได้ถ้ามีคนรอซื้ออยู่แล้ว';t=`ราคากำลังลง ${P(c.v)} ใน 7 วัน ถ้าเก็บไว้แล้วลงต่อแบบนี้จะขาดทุน`}
+else{h='ซื้อได้';t=dwn?'ราคากำลังลง แต่ราคานี้ยังเผื่อไว้พอ':'ได้กำไรตามที่ตั้งไว้'}
+A.innerHTML=`<p class="m">${esc(lab(i))}</p><h2>${h}</h2><p>${t}</p><div class="ps"><div><span class="m">ควรตั้งขาย</span><b class="n">${B(sell)}</b></div><div><span class="m">ซื้อได้ไม่เกิน</span><b class="n">${mx>0?B(mx):'–'}</b></div>${of!=null?`<div><span class="m">${be<of?'ขาดทุน':'กำไร'}ถ้าขายได้</span><b class="n">${B(be-of)}</b></div>`:''}${fast?`<div><span class="m">อยากออกไว ตั้ง</span><b class="n">${B(fast)}</b></div>`:''}</div>`;
+const row=(l,x)=>`<div><span>${l}</span><span class="n">ขาย ${B(x)}</span><b class="n ${net(x)-of<0?'down':'up'}">${net(x)-of<0?'ขาดทุน':'กำไร'} ${B(net(x)-of)}</b></div>`,tol=of!=null?Math.max(0,1-(of+S.ship)/(sell*(1-S.fee/100))):0;
+W.innerHTML=(wk?`<p class="al2">ระวัง: มีคนตั้งขายต่ำสุดแค่ ${U(i.l)} แต่ราคากลาง ${U(i.m)} ราคากลางอาจสูงกว่าที่ขายได้จริง เช็กราคาซื้อขายล่าสุดก่อน</p>`:'')+(of!=null&&mx>0?`<div class="sc"><h3 style="margin-bottom:8px">ถ้าราคาเปลี่ยนก่อนขายได้</h3>${dwn?row(`ลงต่อเหมือน 7 วันที่ผ่านมา (${P(Math.max(-50,c.v))})`,fut):''}${row('ตกอีก 20%',sell*.8)}${row('เท่าเดิม',sell)}${row('ขึ้น 10%',sell*1.1)}<p class="m" style="padding-top:8px">${be>of?`ราคาตกได้อีก ${Math.round(tol*100)}% ก่อนเริ่มขาดทุน`:''}</p>${dwn?`<p><b>ถ้าจะเก็บไว้เกินสัปดาห์ ควรซื้อไม่เกิน ${B(Math.max(0,Math.floor(net(fut)-fut*S.mar/100)))}</b> เผื่อราคาลงต่อ</p>`:''}</div>`:'')+`<p class="m" style="margin-top:12px">ราคากลาง ${U(i.m)} วันที่ ${dn(i.d)} · ${c?`7 วัน ${P(c.v)}`:'ยังไม่มีราคาย้อนหลังของใบนี้ จึงยังบอกทิศทางไม่ได้'} · สภาพดี ไม่ได้เกรด</p>`+(of!=null?'<button id="got" style="margin-top:12px">ซื้อแล้ว เก็บเข้าของฉัน</button>':'');
+if($('got'))$('got').onclick=()=>{change('เก็บเข้าของฉันแล้ว',()=>{if(me.sample){me.items=[];me.sample=false}me.items.push({k:me.next++,id:i.id,q:1,paid:of})})}}
+const DEMO='1 OP18-060 Saint Gunko\n4 OP15-078 Mamaragan\n4 OP18-084 Saint Gunko\n4 OP18-085 Cerberus\n4 OP18-095 I\'m Late, I\'m Very Late!!\n4 OP18-097 Abyss Pentagram\n3 OP18-096 I\'ll Make the Call\n3 OP05-077 Gamma Knife\n4 OP17-074 Yamato\n4 OP18-083 Saint Killingham\n4 OP18-064 Saint Killingham\n2 OP18-088 Saint Sommers\n4 OP18-119 Saint Shamrock\n5 OP18-093 Sleeptids\n1 OP18-065 Saint Gunko';
+function deck(){const S=me.s,bad=[],L=[];$('dt').value.split(/\r?\n/).forEach((l,n)=>{if(!l.trim())return;const m=/^\s*(\d+)\s*[x×]?\s*([A-Za-z]{1,4}\d{0,2}-\d{3})\b\s*(.*)$/.exec(l);if(!m||!+m[1]){bad.push(n+1);return}
+const num=m[2].toUpperCase(),c=db.items.filter(i=>i.num==num&&i.m!=null).sort((a,b)=>a.m-b.m)[0],p=c?Math.max(S.min,thb(c.m)):man[num]??null;L.push({q:+m[1],num,c,p,n:c?c.n:m[3]||num,lead:c?.r=='L'})});
+const main=L.filter(o=>!o.lead).reduce((s,o)=>s+o.q,0),ld=L.filter(o=>o.lead).reduce((s,o)=>s+o.q,0),mis=L.filter(o=>o.p==null),cost=L.reduce((s,o)=>s+(o.p||0)*o.q,0),tot=cost+S.lab+S.ship,d=1-S.fee/100-S.mar/100,price=d>0?nice(tot/d):null,top=[...L].filter(o=>o.p).sort((a,b)=>b.p*b.q-a.p*a.q)[0];
+$('da').innerHTML=!L.length?'<h2>วางรายการการ์ดก่อน</h2>':price==null?'<h2>กำไรกับค่าธรรมเนียมรวมกันเกิน 100%</h2>':`<p class="m">${mis.length?`ยังขาดราคา ${mis.length} แบบ ตัวเลขนี้จึงต่ำกว่าจริง`:'ราคาขายที่ควรตั้ง'}</p><h2 class="n" style="font-size:40px">${B(price)}</h2><div class="ps"><div><span class="m">ค่าการ์ดทั้งเด็ค</span><b class="n">${B(cost)}</b></div><div><span class="m">กำไรถ้าขายได้</span><b class="n">${B(price*(1-S.fee/100)-tot)}</b></div></div>`;
+$('dw').innerHTML=[bad.length?`อ่านบรรทัดที่ ${bad.join(', ')} ไม่ออก ต้องขึ้นต้นด้วยจำนวนแล้วตามด้วยเลขการ์ด`:'',L.length&&main!=50?`การ์ดหลักมี ${main} ใบ เด็คมาตรฐานต้องมี 50 ใบ`:'',L.length&&ld!=1&&L.some(o=>o.lead||o.c)?`มี Leader ${ld} ใบ ต้องมี 1 ใบ`:'',L.some(o=>!o.lead&&o.q>4)?`${L.filter(o=>!o.lead&&o.q>4).map(o=>esc(o.num)).join(', ')} ใส่เกิน 4 ใบ เช็กข้อความบนการ์ดว่าใส่เกินได้`:''].filter(Boolean).map(x=>`<p class="al2">${x}</p>`).join('')+(top&&top.p*top.q>cost*.3?`<p style="margin-top:14px"><b>${esc(top.n)}</b> ${top.q} ใบ คิดเป็น ${Math.round(top.p*top.q/cost*100)}% ของค่าการ์ดทั้งเด็ค ถ้าหาใบนี้ได้ถูก กำไรจะต่างไปมากที่สุด</p>`:'');
+$('dr').innerHTML=L.map(o=>`<div class="dl"><b class="n">${o.q}×</b><div><b>${esc(o.n)}</b><br><span class="m">${esc(o.num)}</span></div><div class="r">${o.c?`<span class="n">${B(o.p)}</span>`:`<input type="number" min="0" step="any" inputmode="decimal" aria-label="ราคาต่อใบ ${esc(o.num)}" placeholder="ใส่ราคา" data-m="${esc(o.num)}" value="${man[o.num]??''}">`}</div><b class="n r">${o.p==null?'–':B(o.p*o.q)}</b></div>`).join('')}
+function sets(){const L=db.sets.slice(0,3).map(s=>{const pk=s.h.reduce((a,b)=>b[1]>a[1]?b:a),e=s.h.at(-1);return{...s,pk,e,f:(e[1]/pk[1]-1)*100}}),n=L[0];
+$('find').textContent=n.f<-3?`ชุดใหม่สุด ${n.id} ราคารวมลงจากจุดสูงสุดแล้ว ${Math.abs(n.f).toFixed(0)}%`:`ชุดใหม่สุด ${n.id} ยังอยู่ใกล้จุดสูงสุด`;
+const age=days(db.asof,T());$('asof').textContent=`ราคาวันที่ ${dn(db.asof,1)}${age>3?` ข้อมูลเก่า ${age} วันแล้ว`:''} · กราฟคือมูลค่ารวมของการ์ดที่ราคา 1 ดอลลาร์ขึ้นไปในแต่ละชุด`;
+$('sets').innerHTML=L.map((s,i)=>`<div><h3>${esc(s.id)} ${esc(s.n)}</h3><span class="big n">${B(s.e[1]*rate())}</span> <span class="m">${s.f<-.5?`ลง ${Math.abs(s.f).toFixed(0)}% จาก ${dn(s.pk[0])}`:'อยู่จุดสูงสุด'}</span><svg id="sv${i}" role="img" aria-label="${esc(s.id)} ${s.h.map(h=>dn(h[0])+' '+U(h[1])).join(', ')}"></svg><span class="m">วางขาย ${dn(s.out,1)}</span></div>`).join('');
+L.forEach((s,i)=>line($('sv'+i),s))}
+function line(g,s){const W=g.clientWidth||260,H=120,a=s.h,t=days(a[0][0],a.at(-1)[0])||1,hi=Math.max(...a.map(x=>x[1])),X=d=>8+days(a[0][0],d)/t*(W-16),Y=v=>98-v/hi*76;
+g.setAttribute('viewBox',`0 0 ${W} ${H}`);g.innerHTML=`<line x1="0" x2="${W}" y1="98" y2="98" stroke="#4d7a80"/><polyline points="${a.map(x=>X(x[0])+','+Y(x[1])).join(' ')}" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/><circle cx="${X(a.at(-1)[0])}" cy="${Y(a.at(-1)[1])}" r="5" fill="#ff9d78" stroke="#063b45" stroke-width="2"/><text x="2" y="115" fill="#bcd6d8" font-size="13">${dn(a[0][0])}</text><text x="${W-2}" y="115" text-anchor="end" fill="#bcd6d8" font-size="13">${dn(a.at(-1)[0])}</text>`+a.map(x=>`<circle cx="${X(x[0])}" cy="${Y(x[1])}" r="13" fill="transparent"><title>${dn(x[0])} ${B(x[1]*rate())} (${U(x[1])})</title></circle>`).join('')}
+function market(){const L=db.items.filter(i=>i.m!=null&&!i.x).map(i=>({i,c:ch(i)})),M=L.filter(x=>x.c&&Math.abs(x.c.v)>=5&&x.i.m*rate()>=100),li=x=>`<li><span>${nm(x.i)}</span><span class="r"><b class="n ${x.c.v>0?'up':'down'}">${x.c.v>0?'▲':'▼'} ${P(x.c.v)}</b><span class="m n">${x.c.o?B(x.c.o*rate())+' → ':''}${B(usd(x.i)*rate())}</span></span></li>`;
+$('ups').innerHTML=M.filter(x=>x.c.v>0).sort((a,b)=>b.c.v-a.c.v).slice(0,5).map(li).join('')||'<li class="m">ไม่มีตัวที่ขึ้นเกิน 5%</li>';$('dns').innerHTML=M.filter(x=>x.c.v<0).sort((a,b)=>a.c.v-b.c.v).slice(0,5).map(li).join('')||'<li class="m">ไม่มีตัวที่ลงเกิน 5%</li>';
+const q=$('q').value.trim().toLowerCase(),fs=$('fs').value,fk=$('fk').value,so=$('so').value,R=L.filter(({i})=>(!fs||i.set==fs)&&(!fk||i.k==fk)&&(!q||[i.n,i.num,i.set].join(' ').toLowerCase().includes(q))).sort((a,b)=>so=='p'?usd(b.i)-usd(a.i):((so=='u'?-1:1)*((a.c?.v??(so=='u'?-999:999))-(b.c?.v??(so=='u'?-999:999)))));
+$('cnt').textContent=`${R.length} รายการ จาก ${db.sets.length} ชุดล่าสุด · ราคากลางสหรัฐฯ แปลงเป็นบาท`;
+$('list').innerHTML=R.slice(0,lim).map(({i})=>`<div class="c"><div>${nm(i)}</div><div class="r"><b class="n">${B(usd(i)*rate())}</b><span class="m n">${U(usd(i))}</span></div><div class="r">${tag(i)}</div><button data-a="${esc(i.id)}">ซื้อดีไหม</button></div>`).join('')+(R.length>lim?`<button id="more">ดูเพิ่ม (เหลือ ${R.length-lim})</button>`:'')||'<p>ไม่พบในรายการนี้</p>'}
+const now=o=>o.id?(it(o.id)?.m!=null?usd(it(o.id))*rate()*me.s.th/100:null):o.v;
+const hit=o=>{const v=now(o);return o.al&&v!=null&&(o.al.d=='up'?v>=o.al.p:v<=o.al.p)},on=o=>o.id?(it(o.id)?.n??o.id):o.n;
+function mine(){$('sam').hidden=!me.sample;const L=me.items.map(o=>({o,v:now(o)})).filter(x=>x.v!=null),v=L.reduce((s,x)=>s+x.v*x.o.q,0),c=L.reduce((s,x)=>s+x.o.paid*x.o.q,0),g=v-c;
+$('tot').innerHTML=me.items.length?[['มูลค่าตอนนี้',B(v),''],['ซื้อมา',B(c),''],[g<0?'ขาดทุนอยู่':'กำไรอยู่',B(g)+(c?` (${P(Math.round(g/c*1000)/10)})`:''),g<0?'down':'up']].map(k=>`<div><span class="m">${k[0]}</span><b class="n ${k[2]}">${k[1]}</b></div>`).join(''):'<p>ยังไม่มีการ์ด เพิ่มใบแรกด้านล่าง หรือกดเก็บจากหน้าตลาด</p>';
+$('own').innerHTML=me.items.map(o=>{const i=o.id&&it(o.id),x=now(o),d=(x??0)-o.paid;return`<div class="o"><div>${i?nm(i):`<b>${esc(on(o))}</b><span class="m">${o.id?'ไม่มีราคาล่าสุด':'ราคาใส่เอง'}</span>`}${o.al?`<br><span class="m">${hit(o)?'ถึงราคาเตือนแล้ว ':'เตือนเมื่อ'}${o.al.d=='up'?'ขึ้นถึง':'ลงถึง'} ${B(o.al.p)}</span>`:''}</div><div><span class="m">${o.q} ใบ ใบละ</span><b class="n">${x==null?'–':B(x)}</b></div><div><span class="m">ซื้อมา</span><b class="n">${B(o.paid)}</b></div><div><span class="m">${d<0?'ขาดทุน':'กำไร'}</span><b class="n ${d<0?'down':'up'}">${x==null?'–':B(d*o.q)}</b></div><div><button class="t" data-e="${o.k}">แก้</button><button class="t" data-d="${o.k}">ลบ</button></div></div>`}).join('');
+const H=me.sample?[]:me.items.filter(hit);$('al').hidden=!H.length;$('alt').textContent=H.map(o=>`${on(o)} ${o.al.d=='up'?'ขึ้นถึง':'ลงถึง'} ${B(o.al.p)} แล้ว ตอนนี้ ${B(now(o))}`).join(' · ')}
+function rel(){const t=T();$('rel').innerHTML=[...db.releases.map(r=>({...r,u:days(t,r.d)})),...db.sets.map(s=>({d:s.out,id:s.id,n:s.n,t:'วางขายแล้ว',u:days(t,s.out)}))].sort((a,b)=>(a.u<0)-(b.u<0)||(a.u<0?b.u-a.u:a.u-b.u)).map(r=>`<div class="c" style="grid-template-columns:minmax(0,1fr) auto"><div style="grid-column:1"><b>${esc(r.id)} ${esc(r.n)}</b><span class="m">${esc(r.t)}</span></div><div class="r" style="grid-column:2;grid-row:1"><b class="n">${r.u>0?`อีก ${r.u} วัน`:r.u==0?'วันนี้':`${-r.u} วันที่แล้ว`}</b><span class="m n">${dn(r.d,1)}</span></div></div>`).join('')}
+function tog(){const own=!find($('fi').value)&&$('fi').value!='';$('lp').hidden=!own;$('fv').required=own;const a=$('fa').value;$('lt').hidden=!a;$('fx').required=!!a}
+function fill(o){ed=o?o.k:null;$('ft').textContent=o?'แก้ไขการ์ด':'เพิ่มการ์ด';$('fi').value=o?(o.id?(it(o.id)?lab(it(o.id)):''):o.n):'';$('fv').value=o?.v??'';$('fq').value=o?.q||1;$('fp').value=o?o.paid:'';$('fa').value=o?.al?.d||'';$('fx').value=o?.al?.p??'';tog()}
+function draw(){for(const v of['buy','deck','mk','my','nw'])$(v).hidden=v!=view;$('hero').hidden=view!='mk';document.querySelectorAll('#nav button').forEach(b=>b.dataset.v==view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));if(view=='buy')buy();if(view=='deck')deck();if(view=='mk'){sets();market()}mine();if(view=='nw')rel()}
+function go(v){view=v;draw();scrollTo(0,0)}
+function change(msg,fn){last=JSON.stringify(me);$('tm').textContent=msg;fn();save();draw();$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,7000)}
+function start(){
+me.items=me.items.map(o=>o.id&&db.old?.[o.id]?{...o,id:db.old[o.id]}:o);
+if(!had)me={...me,items:[{k:1,id:'731750',q:1,paid:21500},{k:2,id:'731747',q:2,paid:1300,al:{d:'up',p:2000}},{k:3,id:'705923',q:3,paid:400}],next:4,sample:true};
+$('fs').innerHTML+=db.sets.map(s=>`<option>${esc(s.id)}</option>`).join('');$('dls').innerHTML=[...db.lab.keys()].map(k=>`<option value="${esc(k)}">`).join('');$('rate').value=rate();
+for(const k of KS){const e=$('s_'+k);e.value=me.s[k];e.oninput=()=>{const v=+e.value;if(e.value===''||!(v>=0)||k=='th'&&v<10)return;me.s[k]=v;save();if(view=='buy')buy();if(view=='deck')deck()}}
+$('nav').onclick=e=>{if(e.target.dataset.v)go(e.target.dataset.v)};for(const x of['fs','fk','so'])$(x).onchange=()=>{lim=40;market()};$('q').oninput=()=>{lim=40;market()};$('fi').oninput=$('fa').onchange=tog;
+$('bc').oninput=$('bo').oninput=buy;$('bf').onsubmit=e=>e.preventDefault();if(innerWidth<600)document.querySelector('.cf').open=false;$('bc').onfocus=e=>e.target.select();const d0=it('734011')||db.items.find(i=>i.m>5);if(d0){$('bc').value=lab(d0);$('bo').value=d0.id=='734011'?450:''}
+$('dt').value=DEMO;$('dt').oninput=()=>{$('dsrc').hidden=$('dt').value!=DEMO;deck()};$('dr').onchange=e=>{const m=e.target.dataset.m;if(m){const v=+e.target.value;if(v>0)man[m]=v;else delete man[m];deck()}};
+$('rate').onchange=e=>{const v=+e.target.value;me.rate=v>0?v:null;save();e.target.value=rate();draw()};
+$('list').onclick=e=>{if(e.target.id=='more'){lim+=80;market()}const a=e.target.dataset.a;if(!a)return;$('bc').value=lab(it(a));$('bo').value='';go('buy');$('bo').focus()};
+$('own').onclick=e=>{const{e:x,d}=e.target.dataset;if(x){fill(me.items.find(o=>o.k==x));$('ft').scrollIntoView()}if(d){if(ed==d)fill();change('ลบแล้ว',()=>me.items=me.items.filter(o=>o.k!=d))}};
+$('clr').onclick=()=>{fill();change('ล้างตัวอย่างแล้ว',()=>{me.items=[];me.sample=false})};
+$('f').onsubmit=e=>{e.preventDefault();const i=find($('fi').value),a=$('fa').value,o={k:ed||me.next,...(i?{id:i.id}:{n:$('fi').value.trim(),v:+$('fv').value}),q:+$('fq').value,paid:+$('fp').value,...(a?{al:{d:a,p:+$('fx').value}}:{})};if(!i&&!o.n)return;change('บันทึกแล้ว',()=>{const j=me.items.findIndex(x=>x.k==ed);if(ed&&j>=0)me.items[j]=o;else{if(me.sample){me.items=[];me.sample=false}me.next++;me.items.push(o)}});fill()};
+$('un').onclick=()=>{if(last){me=JSON.parse(last);last=null;save();fill();draw()}$('toast').hidden=true};
+fill();draw();const ro=new ResizeObserver(()=>{if(view=='mk')db.sets.slice(0,3).forEach((s,i)=>line($('sv'+i),s))});ro.observe($('sets'))}
+const txt=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.text()}),rowsOf=t=>t.split(/\r?\n/).filter(Boolean).map(l=>l.split('|'));
+async function load(){const x=JSON.parse(await txt('data/index.json')),all=[...x.days].sort(),end=all.at(-1);
+const use=new Set([end]);for(const n of[7,14,30,60,90]){const c=all.filter(d=>d!=end).sort((a,b)=>Math.abs(days(a,end)-n)-Math.abs(days(b,end)-n))[0];if(c&&Math.abs(days(c,end)-n)<=3)use.add(c)}
+const ds=[...use].sort(),[C,Q]=await Promise.all([Promise.all(x.sets.map(s=>txt(`data/c/${s.id}.txt`).catch(()=>''))),Promise.all(ds.map(d=>txt(`data/p/${d}.txt`)))]);
+const by=new Map();x.sets.forEach((s,j)=>{for(const[id,num,n,r]of rowsOf(C[j]))by.set(id,{id,num,n,r,set:s.id,k:num||r?'card':'sealed',h:[],m:null,l:null,d:end})});
+ds.forEach((d,j)=>{for(const[id,m,l]of rowsOf(Q[j])){const i=by.get(id),v=parseFloat(m),w=parseFloat(l);if(i&&v>0){i.h.push([d,v]);i.m=v;i.l=w>0?w:null;i.d=d}}
+for(const s of x.sets){const I=[...by.values()].filter(i=>i.set==s.id&&i.k=='card'),p=I.map(i=>i.h.find(h=>h[0]==d)?.[1]).filter(Boolean);if(p.length>I.length*.6&&!s.h.some(h=>h[0]==d))s.h.push([d,Math.round(p.filter(v=>v>=1).reduce((a,b)=>a+b,0))])}});
+for(const s of x.sets)s.h.sort((a,b)=>a[0]<b[0]?-1:1);x.sets=x.sets.sort((a,b)=>a.out<b.out?1:-1);
+for(const e of x.extra||[])if(![...by.values()].some(i=>i.num==e.num&&i.m!=null))by.set(e.id,{...e,set:e.num.split('-')[0],k:'card',h:[[end,e.m]],d:end,x:1});
+x.items=[...by.values()];x.by=by;x.asof=end;x.lab=new Map();for(const i of x.items){let k=lab(i);if(x.lab.has(k))k+=' · '+i.id;i.lab=k;x.lab.set(k,i)}
+db=x;db.sets=db.sets.filter(s=>s.h.length);start()}
+load().catch(e=>{console.error(e);view='mk';$('buy').innerHTML='<section><h2>โหลดราคาไม่ได้ ลองเปิดหน้าใหม่อีกครั้ง</h2></section>'});
+}
+</script></body></html>
