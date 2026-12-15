@@ -1,0 +1,81 @@
+657796||Carrying On His Will - 3rd Anniversary Tournament Pack|
+657797||Carrying On His Will - 3rd Anniversary Tournament 3 Brothers Pack|
+661372|OP13-006|Woop Slap|C
+661373|OP13-008|Emporio.Ivankov|C
+661374|OP13-009|Curly.Dadan|C
+661375|OP13-010|Lord of the Coast|C
+661376|OP13-013|Higuma|C
+661377|OP13-014|Portgas.D.Rouge|C
+661378|OP13-021|Gum-Gum Gatling Gun|C
+661379|OP13-022|Windmill Village|C
+661380|OP13-024|Gordon|C
+661381|OP13-025|Koby|C
+661382|OP13-026|Sunny-Kun|C
+661383|OP13-033|Franky|C
+661384|OP13-034|Brook|C
+661385|OP13-035|Bepo|C
+661386|OP13-039|Gum-Gum Snake Shot|C
+661387|OP13-044|Curiel|C
+661388|OP13-045|Haruta|C
+661389|OP13-047|Fossa|C
+661390|OP13-050|Boa Sandersonia|C
+661391|OP13-053|Marshall.D.Teach|C
+661392|OP13-055|Rakuyo|C
+661393|OP13-056|LittleOars Jr.|C
+661394|OP13-059|Brilliant Punk|C
+661395|OP13-060|Amatsuki Toki|C
+661396|OP13-061|Inuarashi|C
+661397|OP13-068|Douglas Bullet|C
+661398|OP13-069|Tom|C
+661399|OP13-070|Napoleon|C
+661400|OP13-074|Hera|C
+661401|OP13-077|Go All the Way to the Top!!|C
+661402|OP13-078|Oro Jackson|C
+661403|OP13-081|Koala|C
+661404|OP13-085|Saint Jalmac|C
+661405|OP13-092|Saint Mjosgard|C
+661406|OP13-093|Morgans|C
+661407|OP13-094|York|C
+661408|OP13-095|Saint Rosward|C
+661409|OP13-097|The World's Equilibrium Cannot Be Maintained Forever|C
+661410|OP13-099|The Empty Throne|C
+661411|OP13-103|Gyogyo|C
+661412|OP13-105|Kouzuki Momonosuke|C
+661413|OP13-106|Conney|C
+661414|OP13-107|Shaka|C
+661415|OP13-112|Vegapunk|C
+661416|OP13-115|Paper Art Afterimage|C
+661417|OP13-005|Inazuma|UC
+661418|OP13-011|Nefeltari Cobra|UC
+661419|OP13-015|Makino|UC
+661420|OP13-018|Wapol|UC
+661421|OP13-020|Meteor Fist|UC
+661422|OP13-029|Jinbe|UC
+661423|OP13-030|Tony Tony.Chopper|UC
+661424|OP13-032|Nico Robin|UC
+661425|OP13-036|Helmeppo|UC
+661426|OP13-038|Gum-Gum Elephant Gun|UC
+661427|OP13-041|Izo|UC
+661428|OP13-048|Blamenco|UC
+661429|OP13-049|Blenheim|UC
+661430|OP13-052|Boa Marigold|UC
+661431|OP13-058|Phoenix Pyreapple|UC
+661432|OP13-062|Crocus|UC
+661433|OP13-063|Kouzuki Oden|UC
+661434|OP13-071|Nekomamushi|UC
+661435|OP13-073|Prometheus|UC
+661436|OP13-075|Guess We'll Have Another Scrap. You Can Only Risk Death While You're Still Alive!!|UC
+661437|OP13-086|Saint Shalria|UC
+661438|OP13-087|Saint Charlos|UC
+661439|OP13-088|Terry Gilteo|UC
+661440|OP13-090|Hack|UC
+661441|OP13-098|Never Existed... in the First Place...|UC
+661442|OP13-101|Atlas|UC
+661443|OP13-102|Edison|UC
+661444|OP13-109|Jewelry Bonney (109)|UC
+661445|OP13-111|Pythagoras|UC
+661446|OP13-116|The One Who Is the Most Free Is the Pirate King!!!|UC
+661879||Monkey.D.Luffy (3rd Anniversary Tournament 3 Brothers Pack)|L
+661880|OP09-027|Sabo - OP09-027 (3rd Anniversary Tournament 3 Brothers Pack)|UC
+661881|OP07-053|Portgas.D.Ace - OP07-053 (3rd Anniversary Tournament 3 Brothers Pack)|R
+661882|ST01-012|Monkey.D.Luffy - ST01-012 (3rd Anniversary Tournament 3 Brothers Pack)|SR

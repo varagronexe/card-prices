@@ -1,0 +1,17 @@
+627676||Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy Display|
+627677||Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy|
+632776|OP09-061|Monkey.D.Luffy (OP09-061)|L
+632777|ST26-003|Nico Robin|SR
+632778|ST26-005|Monkey.D.Luffy (ST26-005)|SR
+632779|ST26-001|Soba Mask|C
+632780|ST26-002|Tony Tony.Chopper|C
+632781|ST26-004|General Franky|C
+634310|OP05-065|San-Gorou (Reprint)|C
+634311|OP05-066|Jinbe (Reprint)|C
+634312|OP05-070|Fra-Nosuke (Reprint)|UC
+634313|OP09-063|Usopp (Reprint)|C
+634314|OP09-070|Nami (Reprint)|UC
+634315|OP09-076|Roronoa Zoro (Reprint)|R
+634316|OP09-077|Gum-Gum Lightning (Reprint)|UC
+634317|OP09-078|Gum-Gum Giant (Reprint)|R
+634318|ST14-010|Brook (Reprint)|C

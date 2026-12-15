@@ -1,0 +1,20 @@
+536585||Starter Deck 12: Zoro and Sanji|
+536586||Starter Deck 12: Zoro and Sanji Display|
+536587||Starter Deck 12: Zoro and Sanji Display Case|
+539151|ST12-001|Roronoa Zoro & Sanji|L
+539152|ST12-008|Roronoa Zoro|C
+539153|ST12-011|Sanji|C
+539154|ST12-016|Lion Strike|C
+539155|ST12-017|Plastic Surgery Shot|C
+542108|ST12-002|Kuina|C
+542109|ST12-003|Dracule Mihawk|SR
+542110|ST12-004|Humandrill|C
+542112|ST12-005|Perona|C
+542113|ST12-006|Yosaku & Johnny|C
+542114|ST12-007|Rika|C
+542115|ST12-009|Elephant True Bluefin|C
+542117|ST12-010|Emporio.Ivankov|SR
+542118|ST12-012|Charlotte Pudding|C
+542120|ST12-013|Zeff|C
+542124|ST12-014|Duval|C
+542125|ST12-015|Patty & Carne|C

@@ -1,0 +1,37 @@
+692138||Starter Deck EX: Luffy & Ace|
+692139||Starter Deck EX: Luffy & Ace Display|
+692140||Starter Deck EX: Luffy & Ace Bonus Pack|
+693256|ST30-001|Luffy & Ace|L
+693257|ST30-001|Luffy & Ace (Parallel)|L
+693394|ST30-007|Portgas.D.Ace (007)|SR
+693395|ST30-007|Portgas.D.Ace (007) (Parallel)|SR
+693396|ST30-012|Monkey.D.Luffy|SR
+693397|ST30-012|Monkey.D.Luffy (Parallel)|SR
+695418|ST30-002|Inazuma|C
+695419|ST30-002|Inazuma (Full Art)|C
+695420|ST30-003|Edward.Newgate|C
+695421|ST30-003|Edward.Newgate (Full Art)|C
+695422|ST30-004|Emporio.Ivankov|C
+695423|ST30-005|Jozu|C
+695424|ST30-005|Jozu (Full Art)|C
+695425|ST30-006|Jinbe|C
+695426|ST30-006|Jinbe (Full Art)|C
+695429|ST30-008|Marco|C
+695430|ST30-008|Marco (Full Art)|C
+695431|ST30-009|LittleOars Jr.|C
+695432|ST30-009|LittleOars Jr. (Full Art)|C
+695433|ST30-010|Crocodile|C
+695434|ST30-010|Crocodile (Full Art)|C
+695435|ST30-011|Buggy|C
+695436|ST30-011|Buggy (Full Art)|C
+695438|ST30-013|Mr.2.Bon.Kurei(Bentham)|C
+695439|ST30-013|Mr.2.Bon.Kurei(Bentham) (Full Art)|C
+695440|ST30-014|Mr.3(Galdino)|C
+695441|ST30-014|Mr.3(Galdino) (Full Art)|C
+695442|ST30-015|The Name of This Era Is "Whitebeard"!!|C
+695443|ST30-015|The Name of This Era Is "Whitebeard"!! (Parallel)|C
+695444|ST30-016|Can You Still Fight, Luffy?! Of Course!!|C
+695445|ST30-016|Can You Still Fight, Luffy?! Of Course!! (Parallel)|C
+695446|ST30-017|And You Get Yourself in Big Trouble!!|C
+695447|ST30-017|And You Get Yourself in Big Trouble!! (Parallel)|C
+695745|ST30-004|Emporio.Ivankov (Full Art)|C

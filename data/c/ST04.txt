@@ -1,0 +1,19 @@
+288223||Starter Deck 4: Animal Kingdom Pirates Display|
+288224||Starter Deck 4: Animal Kingdom Pirates|
+288269|ST04-001|Kaido (001)|L
+288271|ST04-002|Ulti|C
+288274|ST04-003|Kaido (003)|SR
+288276|ST04-004|King|SR
+288278|ST04-005|Queen|C
+288281|ST04-006|Sasaki|C
+288283|ST04-007|Sheepshead|C
+288285|ST04-008|Jack|C
+288287|ST04-009|Ginrummy|C
+288292|ST04-010|Who's.Who|C
+288293|ST04-011|Black Maria|C
+288294|ST04-012|Page One|C
+288295|ST04-013|X.Drake|C
+288296|ST04-014|Lead Performer "Disaster"|C
+288297|ST04-015|Brachio Bomber|C
+288298|ST04-016|Blast Breath|C
+288299|ST04-017|Onigashima Island|C

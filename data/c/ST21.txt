@@ -1,0 +1,36 @@
+606575||Starter Deck EX: Gear 5|
+606576||Starter Deck EX: Gear 5 Display|
+615564|ST21-001|Monkey.D.Luffy (001)|L
+615565|ST21-001|Monkey.D.Luffy (001) (Parallel)|L
+615566|ST21-002|Usopp|C
+615567|ST21-002|Usopp (Parallel)|C
+615568|ST21-003|Sanji|C
+615569|ST21-003|Sanji (Parallel)|C
+615570|ST21-004|Jewelry Bonney|C
+615571|ST21-004|Jewelry Bonney (Parallel)|C
+615572|ST21-005|Jinbe|C
+615573|ST21-005|Jinbe (Parallel)|C
+615574|ST21-006|Stussy|C
+615575|ST21-006|Stussy (Parallel)|C
+615576|ST21-007|Sentomaru|C
+615577|ST21-007|Sentomaru (Parallel)|C
+615578|ST21-008|Tony Tony.Chopper|C
+615579|ST21-008|Tony Tony.Chopper (Parallel)|C
+615580|ST21-009|Nami|C
+615581|ST21-009|Nami (Parallel)|C
+615582|ST21-010|Nico Robin|C
+615583|ST21-010|Nico Robin (Parallel)|C
+615584|ST21-011|Franky|C
+615585|ST21-011|Franky (Parallel)|C
+615586|ST21-012|Brook|C
+615587|ST21-012|Brook (Parallel)|C
+615588|ST21-013|Vegapunk|C
+615589|ST21-013|Vegapunk (Parallel)|C
+615590|ST21-014|Monkey.D.Luffy (014)|SR
+615591|ST21-014|Monkey.D.Luffy (014) (Parallel)|SR
+615592|ST21-015|Roronoa Zoro|SR
+615593|ST21-015|Roronoa Zoro (Parallel)|SR
+615594|ST21-016|Gum-Gum Dawn Whip|C
+615595|ST21-017|Gum-Gum Mole Pistol|C
+624351||DON!! Card|DON!!
+628485||Starter Deck EX: Gear 5 Bonus Pack|

@@ -1,0 +1,17 @@
+627678||Starter Deck 27: BLACK Marshall.D.Teach|
+627679||Starter Deck 27: BLACK Marshall.D.Teach Display|
+632819|OP09-081|Marshall.D.Teach (OP09-081)|L
+633092|ST27-003|Kuzan|SR
+633093|ST27-005|Marshall.D.Teach (ST27-005)|SR
+633179|ST27-001|Avalo Pizarro|C
+633180|ST27-002|Catarina Devon|C
+633181|ST27-004|Sanjuan.Wolf|C
+634319|OP09-083|Van Augur (Reprint)|R
+634320|OP09-086|Jesus Burgess (Reprint)|R
+634321|OP09-088|Shiryu (Reprint)|UC
+634322|OP09-089|Stronger (Reprint)|UC
+634323|OP09-090|Doc Q (Reprint)|R
+634324|OP09-091|Vasco Shot (Reprint)|C
+634325|OP09-095|Laffitte (Reprint)|R
+634326|OP09-099|Fullalead (Reprint)|C
+634327|OP10-084|Sanjuan.Wolf (Reprint)|C

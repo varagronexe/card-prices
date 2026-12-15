@@ -1,0 +1,19 @@
+288226||Starter Deck 2: Worst Generation|
+288231||Starter Deck 2: Worst Generation Display|
+288249|ST02-001|Eustass"Captain"Kid (001)|L
+288250|ST02-002|Vito|C
+288251|ST02-003|Urouge|C
+288252|ST02-004|Capone"Gang"Bege|C
+288253|ST02-005|Killer|C
+288254|ST02-006|Koby|C
+288255|ST02-007|Jewelry Bonney|C
+288256|ST02-008|Scratchmen Apoo|C
+288257|ST02-009|Trafalgar Law|SR
+288258|ST02-010|Basil Hawkins|C
+288259|ST02-011|Heat|C
+288260|ST02-012|Bepo|C
+288261|ST02-013|Eustass"Captain"Kid (013)|SR
+288262|ST02-014|X.Drake|C
+288263|ST02-015|Scalpel|C
+288264|ST02-016|Repel|C
+288265|ST02-017|Straw Sword|C

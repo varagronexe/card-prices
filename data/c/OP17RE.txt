@@ -1,0 +1,76 @@
+712666|OP17-002|Atmos|C
+712667|OP17-004|Inuarashi & Nekomamushi|C
+712668|OP17-006|Kingdew|C
+712669|OP17-009|Haruta|UC
+712670|OP17-010|Fossa|C
+712671|OP17-011|Blamenco|C
+712672|OP17-012|Blenheim|C
+712673|OP17-013|Portgas.D.Ace|UC
+712674|OP17-014|Whitey Bay|C
+712675|OP17-015|Marco|UC
+712676|OP17-016|Rakuyo|UC
+712677|OP17-017|Ga Ha Ha Ha!!|C
+712678|OP17-018|The Power to Destroy the World|UC
+712679|OP17-021|Crone Oli|UC
+712680|OP17-023|Nami (023)|UC
+712681|OP17-024|Howling Gab|C
+712682|OP17-025|Building Snake|UC
+712683|OP17-026|Fugar|UC
+712684|OP17-028|Bonk Punch & Monster|C
+712685|OP17-030|Monkey.D.Luffy (030)|C
+712686|OP17-034|Rockstar|C
+712687|OP17-035|Roronoa Zoro (035)|C
+712688|OP17-036|Withdraw Now and Allow Me to Save Face|UC
+712689|OP17-038|I Think He's Seen an Ugly Future...|C
+712690|OP17-041|Wang Zhi|UC
+712691|OP17-043|Ganzui|UC
+712692|OP17-044|Captain John|UC
+712693|OP17-045|Kyo|UC
+712694|OP17-047|Shiki (047)|C
+712695|OP17-050|Streusen (050)|C
+712696|OP17-051|Jinbe (051)|C
+712697|OP17-052|Don Marlon|C
+712698|OP17-053|Barbell|C
+712699|OP17-056|Rocks Pirates|UC
+712700|OP17-057|Fullalead|C
+712701|OP17-059|Aramaki|UC
+712702|OP17-064|King|C
+712703|OP17-065|Queen|UC
+712704|OP17-066|Kurozumi Orochi|C
+712705|OP17-067|Kurozumi Kanjuro|C
+712706|OP17-068|Sasaki|C
+712707|OP17-069|Jack|UC
+712708|OP17-070|Scratchmen Apoo|C
+712709|OP17-071|Who's.Who|C
+712710|OP17-072|Black Maria|C
+712711|OP17-073|Basil Hawkins|UC
+712712|OP17-075|X.Drake|C
+712713|OP17-077|Kundali Dragon Swarm|UC
+712714|OP17-078|Drunken Dragon Bagua|C
+712715|OP17-082|Sanji|C
+712716|OP17-083|Jinbe (083)|C
+712717|OP17-084|Tony Tony.Chopper|UC
+712718|OP17-085|Dorry|UC
+712719|OP17-086|Nami (086)|UC
+712720|OP17-088|Hajrudin|C
+712721|OP17-090|Franky|C
+712722|OP17-091|Brook|C
+712723|OP17-092|Brogy|UC
+712724|OP17-094|Rodo|UC
+712725|OP17-095|Roronoa Zoro (095)|C
+712726|OP17-097|I'll Feed on This Rage and Use It to Bring the World to Ruin!!!|C
+712727|OP17-098|Gum-Gum Kong Gun|C
+712728|OP17-100|Capone"Gang"Bege|C
+712729|OP17-101|Caribou|C
+712730|OP17-102|Charlotte Oven|UC
+712731|OP17-103|Charlotte Katakuri|UC
+712732|OP17-104|Charlotte Cracker|UC
+712733|OP17-105|Charlotte Chiffon|C
+712734|OP17-106|Charlotte Smoothie|C
+712735|OP17-107|Charlotte Daifuku|UC
+712736|OP17-108|Charlotte Brulee|C
+712737|OP17-110|Charlotte Perospero|C
+712738|OP17-111|Charlotte Mont-d'or|C
+712739|OP17-116|Fulgora|UC
+712740|OP17-117|Maser Saber|C
+712741||The World's Strongest Warriors - 4th Anniversary Tournament Pack|

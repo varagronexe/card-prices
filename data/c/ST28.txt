@@ -1,0 +1,17 @@
+627680||Starter Deck 28: GREEN/YELLOW Yamato Display|
+627681||Starter Deck 28: GREEN/YELLOW Yamato|
+634623|OP06-022|Yamato (OP06-022)|L
+635303|OP06-100|Inuarashi (Reprint)|UC
+635304|OP06-103|Kawamatsu (Reprint)|C
+635305|OP06-104|Kikunojo (Reprint)|R
+635306|OP06-109|Denjiro (Reprint)|UC
+635307|OP06-110|Nekomamushi (Reprint)|UC
+635308|OP06-112|Raizo (Reprint)|C
+635309|OP07-116|Blaze Slice (Reprint)|R
+635310|OP09-035|Portgas.D.Ace (Reprint)|UC
+635311|ST13-016|Yamato (Reprint)|C
+635312|ST28-001|Ashura Doji|C
+635313|ST28-002|Izo|C
+635314|ST28-003|Kin'emon|C
+635315|ST28-004|Kouzuki Momonosuke|SR
+635316|ST28-005|Yamato|SR

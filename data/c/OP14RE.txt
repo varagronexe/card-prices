@@ -1,0 +1,90 @@
+671793|EB04-041|Stealth Black|C
+671794|EB04-011|Scaled Neptunian|C
+671795|EB04-014|Kouzuki Sukiyaki|C
+671796|EB04-016|Bird Neptunian|C
+671797|EB04-017|Mystoms|C
+671798|EB04-020|Shark Brick Fist|C
+671799|EB04-021|Igaram|C
+671800|EB04-024|Terracotta|C
+671801|EB04-026|Bluegrass|C
+671802|EB04-033|Groggy Monsters|C
+671803|EB04-034|Charlotte Pudding|C
+671804|EB04-035|Hitokiri Kamazo|C
+671805|EB04-037|Porche|C
+671806|OP14-003|Capone"Gang"Bege|C
+671807|OP14-005|Killer|C
+671808|OP14-006|Shachi & Penguin|C
+671809|OP14-007|Jewelry Bonney|C
+671810|OP14-008|Scratchmen Apoo|C
+671811|OP14-012|Bepo|C
+671812|OP14-017|Chambres|C
+671813|OP14-021|Issho - OP14-021|C
+671814|OP14-024|Kin'emon|C
+671815|OP14-025|Kuro|C
+671816|OP14-028|Johnny|C
+671817|OP14-030|Chaka & Pell - OP14-030|C
+671818|OP14-035|Yosaku|C
+671819|OP14-036|Strive to Surpass me, Roronoa Zoro!!!|C
+671820|OP14-044|Edward.Newgate|C
+671821|OP14-048|Shiryu|C
+671822|OP14-051|Hatchan|C
+671823|OP14-052|Hannyabal|C
+671824|OP14-053|Vista|C
+671825|OP14-055|The Macro Gang|C
+671826|OP14-056|Wadatsumi|C
+671827|OP14-057|Don't Worry!! I'm Here!!|C
+671828|OP14-062|Gladius|C
+671829|OP14-064|Giolla|C
+671830|OP14-065|Senor Pink|C
+671831|OP14-066|Diamante|C
+671832|OP14-070|Buffalo|C
+671833|OP14-073|Machvise|C
+671834|OP14-075|Lao.G|C
+671835|OP14-078|Bullet String|C
+671836|OP14-081|Spider Mice|C
+671837|OP14-082|Oinkchuck|C
+671838|OP14-086|Miss Doublefinger(Zala)|C
+671839|OP14-088|Miss.MerryChristmas(Drophy)|C
+671840|OP14-089|Ryuma|C
+671841|OP14-093|Mr.4(Babe)|C
+671842|OP14-095|Mr.9|C
+671843|OP14-098|Crescent Cutlass|C
+671844|OP14-101|Oars|C
+671845|OP14-102|Kumacy|C
+671846|OP14-103|Gloriosa (Grandma Nyon)|C
+671847|OP14-106|Salome|C
+671848|OP14-109|Victoria Cindry|C
+671849|OP14-115|Rindo|C
+671850|OP14-116|Salamander|C
+671851|EB04-029|I Heard the Sound...of a Lady's Teardrops Falling|UC
+671852|OP14-002|Urouge|UC
+671853|OP14-004|Cavendish|UC
+671854|OP14-010|Basil Hawkins|UC
+671855|OP14-011|Bartolomeo|UC
+671856|OP14-019|I Have a Plan to Take Down One of the Four Emperors!!|UC
+671857|OP14-022|Usopp|UC
+671858|OP14-026|Kouzuki Oden|UC
+671859|OP14-032|Humandrill|UC
+671860|OP14-038|I Never Bother to Remember the Faces of Trash|UC
+671861|OP14-039|Coffin Boat|UC
+671862|OP14-045|Kuroobi|UC
+671863|OP14-046|Koala|UC
+671864|OP14-050|Chew|UC
+671865|OP14-054|Fisher Tiger|UC
+671866|OP14-059|Please Take Me with You!! I Can Be of Great Help to You!!|UC
+671867|OP14-067|Dellinger|UC
+671868|OP14-068|Trebol|UC
+671869|OP14-071|Pica|UC
+671870|OP14-072|Baby 5|UC
+671871|OP14-077|Penta-Chromatic String|UC
+671872|OP14-083|Ms. Wednesday|UC
+671873|OP14-085|Miss.Goldenweek(Marianne)|UC
+671874|OP14-094|Mr.5(Gem)|UC
+671875|OP14-097|Hurry Up and Make Me the Pirate King!|UC
+671876|OP14-099|Disappointed?|UC
+671877|OP14-105|Gorgon Sisters|UC
+671878|OP14-107|Shakuyaku|UC
+671879|OP14-113|Marguerite|UC
+671880|OP14-114|Ran|UC
+671881|OP14-117|Brick Bat|UC
+671882||The Azure Sea's Seven - Release Event Pack|

@@ -1,0 +1,53 @@
+628478||Learn Together Deck Set|
+628479||Learn Together Deck Set Display|
+656631|OP12-020|Roronoa Zoro - OP12-020 (Zoro Deck)|L
+656637|OP12-028|Kouzuki Hiyori (Zoro Deck)|R
+656638|OP12-023|Kawamatsu (Zoro Deck)|UC
+656639|OP12-027|Koushirou (Zoro Deck)|UC
+656640|OP12-029|Shimotsuki Kouzaburou (Zoro Deck)|UC
+656641|EB02-019|Roronoa Zoro - EB02-019 (Zoro Deck)|R
+656642|OP06-036|Ryuma (Zoro Deck)|R
+656643|OP12-036|Roronoa Zoro - OP12-036 (Zoro Deck)|C
+656644|EB01-012|Cavendish (Zoro Deck)|SR
+656645|OP10-030|Smoker (Zoro Deck)|SR
+656646|OP12-031|Tashigi (Zoro Deck)|R
+656648|OP12-025|Kin'emon (Zoro Deck)|C
+656649|OP12-032|Nekomamushi (Zoro Deck)|UC
+656650|OP06-038|The Billion-fold World Trichiliocosm (Zoro Deck)|UC
+656651|OP12-039|Luffy Is the Man Who Will Become the King of Pirates!!! (Zoro Deck)|R
+656654|P-069|Koala (Luffy Deck)|PR
+656655|ST21-001|Monkey.D.Luffy - ST21-001 (Luffy Deck)|L
+656656|OP01-016|Nami - OP01-016 (Luffy Deck)|R
+656657|ST21-003|Sanji - ST21-003 (Luffy Deck)|C
+656659|ST21-010|Nico Robin - ST21-010 (Luffy Deck)|C
+656660|OP10-011|Tony Tony.Chopper - OP10-011 (Luffy Deck)|R
+656662|ST21-008|Tony Tony.Chopper - ST21-008 (Luffy Deck)|C
+656665|ST21-015|Roronoa Zoro - ST21-015 (Luffy Deck)|SR
+656666|OP09-005|Silvers Rayleigh (Luffy Deck)|R
+656669|OP10-013|Nami - OP10-013 (Luffy Deck)|C
+656670|OP11-003|Usopp - OP11-003 (Luffy Deck)|UC
+656671|OP11-016|Roronoa Zoro - OP11-016 (Luffy Deck)|UC
+656673|ST21-014|Monkey.D.Luffy - ST21-014 (Luffy Deck)|SR
+656674|OP10-019|Divine Departure (Luffy Deck)|R
+656676|OP06-018|Gum-Gum King Kong Gatling (Luffy Deck)|R
+656677|ST21-017|Gum-Gum Mole Pistol (Luffy Deck)|C
+656678|OP11-041|Nami - OP11-041 (Nami Deck)|L
+656688|OP11-048|Capone"Gang"Bege (Nami Deck)|R
+656691|P-056|Roronoa Zoro - P-056 (Nami Deck)|PR
+656692|EB02-022|Usopp - EB02-022 (Nami Deck)|R
+656693|OP11-056|Brook (Nami Deck)|R
+656694|P-053|Nami - P-053 (Nami Deck)|PR
+656695|OP11-054|Nami - OP11-054|SR
+656699|OP09-107|Nico Robin - OP09-107 (Nami Deck)|R
+656700|OP11-051|Sanji - OP11-051 (Nami Deck)|SR
+656701|OP11-118|Monkey.D.Luffy - OP11-118 (Nami Deck)|SEC
+656702|OP11-114|Gum-Gum Fire-Fist Pistol Red Hawk (Nami Deck)|R
+656704|OP11-060|Let's Crash This Wedding!!! (Nami Deck)|R
+659233|ST10-004|Sanji - ST10-004|C
+659234|OP06-023|Arlong - OP06-023|R
+659235|OP07-015|Monkey.D.Dragon - OP07-015|SR
+659236|EB01-003|Kid & Killer - EB01-003|R
+664049|ST12-008|Roronoa Zoro - ST12-008|C
+664050|OP07-044|Dracule Mihawk - OP07-044|C
+664052|OP10-020|Gum-Gum UFO - OP10-020|UC
+664053|OP08-028|Nekomamushi - OP08-028|UC

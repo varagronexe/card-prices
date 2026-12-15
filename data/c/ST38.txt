@@ -1,0 +1,19 @@
+735364||Starter Deck 38: Baroque Works|
+735365||Starter Deck 38: Baroque Works Display|
+738552|ST38-001|Mr.0(Crocodile)|L
+738553|ST38-002|Ms. Wednesday|C
+738554|ST38-003|Ms. All Sunday|SR
+738555|ST38-004|Miss.Goldenweek(Marianne)|C
+738556|ST38-005|Miss Doublefinger(Zala)|C
+738557|ST38-006|Miss.Valentine(Mikita)|C
+738558|ST38-007|Miss.MerryChristmas(Drophy)|C
+738559|ST38-008|Mr.0(Crocodile) (008)|SR
+738560|ST38-009|Mr.1(Daz.Bonez)|C
+738561|ST38-010|Mr.2.Bon.Kurei(Bentham)|C
+738562|ST38-011|Mr.3(Galdino)|C
+738563|ST38-012|Mr.4(Babe)|C
+738564|ST38-013|Mr.5(Gem)|C
+738565|ST38-014|Mr.9|C
+738566|ST38-015|Don't Be So Full of Yourself. Fish Bait.|C
+738567|ST38-016|Do You Realize Who I Am?!|C
+738568|ST38-017|I've Won. Soon the Poison Will Start to Take Effect.|C

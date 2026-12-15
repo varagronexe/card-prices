@@ -1,0 +1,76 @@
+600705||Emperors in the New World - 2nd Anniversary Tournament Pack|
+600713|OP09-003|Shachi & Penguin|C
+600715|OP09-006|Howling Gab|C
+600716|OP09-007|Heat|C
+600717|OP09-010|Bonk Punch|C
+600718|OP09-012|Monster|C
+600719|OP09-016|Rockstar|C
+600720|OP09-019|Nobody Hurts a Friend of Mine!!!!|C
+600721|OP09-021|Red Force|C
+600722|OP09-024|Usopp (024)|C
+600723|OP09-028|Sanji (028)|C
+600724|OP09-029|Tony Tony.Chopper|C
+600725|OP09-033|Nico Robin (033)|C
+600726|OP09-036|Monkey.D.Luffy (036)|C
+600727|OP09-038|Rob Lucci (038)|C
+600728|OP09-041|Soul Franky Swing Arm Boxing Solid|C
+600729|OP09-047|Kouzuki Oden|C
+600730|OP09-049|Jozu|C
+600731|OP09-052|Marco|C
+600732|OP09-054|Richie|C
+600733|OP09-055|Mr.1(Daz.Bonez)|C
+600734|OP09-058|Special Muggy Ball|C
+600735|OP09-060|Emptee Bluffs Island|C
+600736|OP09-063|Usopp (063)|C
+600737|OP09-067|Jinbe|C
+600738|OP09-071|Nico Robin (071)|C
+600739|OP09-073|Brook (073)|C
+600740|OP09-074|Bepo|C
+600741|OP09-079|Gum-Gum Jump Rope|C
+600742|OP09-080|Thousand Sunny|C
+600743|OP09-082|Avalo Pizarro|C
+600744|OP09-085|Gecko Moria|C
+600745|OP09-087|Charlotte Pudding|C
+600746|OP09-091|Vasco Shot|C
+600747|OP09-092|Marshall.D.Teach (092)|C
+600748|OP09-094|Peachbeard|C
+600749|OP09-097|Black Vortex|C
+600750|OP09-099|Fullalead|C
+600751|OP09-105|Sanji (105)|C
+600752|OP09-106|Nico Olvia|C
+600753|OP09-110|Pierre|C
+600754|OP09-111|Brook (111)|C
+600755|OP09-112|Belo Betty|C
+600756|OP09-113|Morley|C
+600757|OP09-114|Lindbergh|C
+600758|OP09-116|Never Underestimate the Power of Miracles!!|C
+600759|OP09-008|Building Snake|UC
+600760|OP09-011|Hongo|UC
+600761|OP09-014|Limejuice|UC
+600762|OP09-017|Wire|UC
+600763|OP09-018|Get Out of Here!|UC
+600764|OP09-025|Crocodile (025)|UC
+600765|OP09-027|Sabo (027)|UC
+600766|OP09-030|Trafalgar Law|UC
+600767|OP09-032|Donquixote Rosinante (032)|UC
+600768|OP09-035|Portgas.D.Ace|UC
+600769|OP09-040|Thunder Lance Flip Caliber Phoenix Shot|UC
+600770|OP09-043|Alvida|UC
+600771|OP09-044|Izo|UC
+600772|OP09-045|Cabaji|UC
+600773|OP09-053|Mohji|UC
+600774|OP09-059|Murder at the Steam Bath|UC
+600775|OP09-064|Killer|UC
+600776|OP09-066|Jean Bart|UC
+600777|OP09-068|Tony Tony.Chopper (067)|UC
+600778|OP09-070|Nami (070)|UC
+600779|OP09-075|Eustass"Captain"Kid|UC
+600780|OP09-077|Gum-Gum Lightning|UC
+600781|OP09-084|Catarina Devon|UC
+600782|OP09-088|Shiryu|UC
+600783|OP09-089|Stronger|UC
+600784|OP09-098|Black Hole|UC
+600785|OP09-100|Karasu|UC
+600786|OP09-108|Bartholomew Kuma|UC
+600787|OP09-109|Jaguar.D.Saul|UC
+600788|OP09-115|Ice Block Partisan|UC

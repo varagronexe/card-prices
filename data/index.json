@@ -1,0 +1,768 @@
+{
+ "rate": 33.85,
+ "days": [
+  "2026-12-07",
+  "2026-12-15"
+ ],
+ "sets": [
+  {
+   "id": "OP18",
+   "gid": 24833,
+   "n": "The Dominance of God",
+   "out": "2026-11-20",
+   "h": [
+    [
+     "2026-11-21",
+     4703
+    ],
+    [
+     "2026-11-28",
+     7378
+    ],
+    [
+     "2026-12-05",
+     6869
+    ],
+    [
+     "2026-12-12",
+     6504
+    ],
+    [
+     "2026-12-14",
+     6299
+    ]
+   ]
+  },
+  {
+   "id": "EB05",
+   "gid": 24820,
+   "n": "Heroines Edition Vol. 2",
+   "out": "2026-10-30",
+   "h": [
+    [
+     "2026-10-31",
+     5374
+    ],
+    [
+     "2026-11-07",
+     7312
+    ],
+    [
+     "2026-11-14",
+     7086
+    ],
+    [
+     "2026-11-21",
+     6687
+    ],
+    [
+     "2026-11-28",
+     6170
+    ],
+    [
+     "2026-12-05",
+     6350
+    ],
+    [
+     "2026-12-12",
+     6275
+    ],
+    [
+     "2026-12-14",
+     6241
+    ]
+   ]
+  },
+  {
+   "id": "OP17",
+   "gid": 24736,
+   "n": "The World's Strongest Warriors",
+   "out": "2026-08-28",
+   "h": [
+    [
+     "2026-11-14",
+     13843
+    ],
+    [
+     "2026-11-21",
+     13457
+    ],
+    [
+     "2026-11-28",
+     12972
+    ],
+    [
+     "2026-12-05",
+     12544
+    ],
+    [
+     "2026-12-12",
+     12444
+    ],
+    [
+     "2026-12-14",
+     12423
+    ]
+   ]
+  },
+  {
+   "id": "OP19",
+   "gid": 24966,
+   "n": "Come In, World",
+   "out": "2027-03-05",
+   "h": []
+  },
+  {
+   "id": "ST37",
+   "gid": 24957,
+   "n": "Starter Deck 37 The Desert Princess and the Pirates",
+   "out": "2026-12-18",
+   "h": []
+  },
+  {
+   "id": "ST38",
+   "gid": 24958,
+   "n": "Starter Deck 38 Baroque Works",
+   "out": "2026-12-18",
+   "h": []
+  },
+  {
+   "id": "OP18RE",
+   "gid": 24834,
+   "n": "The Dominance of God Release Event Cards",
+   "out": "2026-11-13",
+   "h": []
+  },
+  {
+   "id": "SD01",
+   "gid": 24708,
+   "n": "Set Sail Deck Set",
+   "out": "2026-09-18",
+   "h": []
+  },
+  {
+   "id": "OP17RE",
+   "gid": 24775,
+   "n": "The World's Strongest Warriors Release Event Cards",
+   "out": "2026-08-21",
+   "h": []
+  },
+  {
+   "id": "ST31",
+   "gid": 24749,
+   "n": "Starter Deck 31 RED Monkey.D.Luffy",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "ST32",
+   "gid": 24750,
+   "n": "Starter Deck 32 GREEN Roronoa Zoro",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "ST33",
+   "gid": 24751,
+   "n": "Starter Deck 33 BLUE Kuzan",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "ST34",
+   "gid": 24752,
+   "n": "Starter Deck 34 PURPLE Charlotte Katakuri",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "ST35",
+   "gid": 24753,
+   "n": "Starter Deck 35 RED/BLACK Sabo",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "ST36",
+   "gid": 24754,
+   "n": "Starter Deck 36 YELLOW Eustass\"Captain\"Kid",
+   "out": "2026-07-31",
+   "h": []
+  },
+  {
+   "id": "OP16",
+   "gid": 24664,
+   "n": "The Time of Battle",
+   "out": "2026-06-12",
+   "h": []
+  },
+  {
+   "id": "ST30",
+   "gid": 24678,
+   "n": "Starter Deck 30 EX Luffy & Ace",
+   "out": "2026-06-12",
+   "h": []
+  },
+  {
+   "id": "OP16RE",
+   "gid": 24677,
+   "n": "The Time of Battle Release Event Cards",
+   "out": "2026-06-05",
+   "h": []
+  },
+  {
+   "id": "OP15EB04",
+   "gid": 24637,
+   "n": "Adventure on Kami's Island",
+   "out": "2026-04-03",
+   "h": []
+  },
+  {
+   "id": "OP15RE",
+   "gid": 24638,
+   "n": "Adventure on Kami's Island Release Event Cards",
+   "out": "2026-03-27",
+   "h": []
+  },
+  {
+   "id": "EB03",
+   "gid": 24545,
+   "n": "Extra Booster One Piece Heroines Edition",
+   "out": "2026-02-20",
+   "h": []
+  },
+  {
+   "id": "OP14EB04",
+   "gid": 24537,
+   "n": "The Azure Sea's Seven",
+   "out": "2026-01-16",
+   "h": []
+  },
+  {
+   "id": "ST29",
+   "gid": 24575,
+   "n": "Starter Deck 29 Egghead",
+   "out": "2026-01-16",
+   "h": []
+  },
+  {
+   "id": "OP14RE",
+   "gid": 24579,
+   "n": "The Azure Sea's Seven Release Event Cards",
+   "out": "2026-01-09",
+   "h": []
+  },
+  {
+   "id": "OP13",
+   "gid": 24303,
+   "n": "Carrying On His Will",
+   "out": "2025-11-07",
+   "h": []
+  },
+  {
+   "id": "OP13ANN",
+   "gid": 24498,
+   "n": "Carrying On His Will Release Event Cards (3rd Anniversary Tournament)",
+   "out": "2025-10-31",
+   "h": []
+  },
+  {
+   "id": "LT01",
+   "gid": 24306,
+   "n": "Learn Together Deck Set",
+   "out": "2025-10-03",
+   "h": []
+  },
+  {
+   "id": "PRB02",
+   "gid": 24305,
+   "n": "Premium Booster -The Best- Vol. 2",
+   "out": "2025-10-03",
+   "h": []
+  },
+  {
+   "id": "ST22",
+   "gid": 24304,
+   "n": "Starter Deck 22 Ace & Newgate",
+   "out": "2025-09-05",
+   "h": []
+  },
+  {
+   "id": "OP12",
+   "gid": 24302,
+   "n": "Legacy of the Master",
+   "out": "2025-08-22",
+   "h": []
+  },
+  {
+   "id": "OP12RE",
+   "gid": 24406,
+   "n": "Legacy of the Master Release Event Cards",
+   "out": "2025-08-15",
+   "h": []
+  },
+  {
+   "id": "OP11",
+   "gid": 24241,
+   "n": "A Fist of Divine Speed",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST23",
+   "gid": 24282,
+   "n": "Starter Deck 23 RED Shanks",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST24",
+   "gid": 24283,
+   "n": "Starter Deck 24 GREEN Jewelry Bonney",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST25",
+   "gid": 24284,
+   "n": "Starter Deck 25 BLUE Buggy",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST26",
+   "gid": 24285,
+   "n": "Starter Deck 26 PURPLE/BLACK Monkey.D.Luffy",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST27",
+   "gid": 24286,
+   "n": "Starter Deck 27 BLACK Marshall.D.Teach",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "ST28",
+   "gid": 24287,
+   "n": "Starter Deck 28 GREEN/YELLOW Yamato",
+   "out": "2025-06-06",
+   "h": []
+  },
+  {
+   "id": "OP11RE",
+   "gid": 24242,
+   "n": "A Fist of Divine Speed Release Event Cards",
+   "out": "2025-05-30",
+   "h": []
+  },
+  {
+   "id": "EB02",
+   "gid": 23834,
+   "n": "Extra Booster Anime 25th Collection",
+   "out": "2025-05-09",
+   "h": []
+  },
+  {
+   "id": "OP10",
+   "gid": 23766,
+   "n": "Royal Blood",
+   "out": "2025-03-21",
+   "h": []
+  },
+  {
+   "id": "OP10RE",
+   "gid": 24068,
+   "n": "Royal Blood Release Event Cards",
+   "out": "2025-03-14",
+   "h": []
+  },
+  {
+   "id": "ST21",
+   "gid": 23991,
+   "n": "Starter Deck 21 EX Gear 5",
+   "out": "2025-03-14",
+   "h": []
+  },
+  {
+   "id": "OP09",
+   "gid": 23589,
+   "n": "Emperors in the New World",
+   "out": "2024-12-13",
+   "h": []
+  },
+  {
+   "id": "OP09ANN",
+   "gid": 23590,
+   "n": "Emperors in the New World Release Event Cards (2nd Anniversary Tournament)",
+   "out": "2024-12-06",
+   "h": []
+  },
+  {
+   "id": "OPDD",
+   "gid": 23907,
+   "n": "One Piece Demo Deck Cards",
+   "out": "2024-12-05",
+   "h": []
+  },
+  {
+   "id": "OPRP",
+   "gid": 23890,
+   "n": "Revision Pack Cards",
+   "out": "2024-11-26",
+   "h": []
+  },
+  {
+   "id": "PRB01",
+   "gid": 23496,
+   "n": "Premium Booster -The Best-",
+   "out": "2024-11-08",
+   "h": []
+  },
+  {
+   "id": "ST15",
+   "gid": 23490,
+   "n": "Starter Deck 15 RED Edward.Newgate",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "ST16",
+   "gid": 23491,
+   "n": "Starter Deck 16 GREEN Uta",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "ST17",
+   "gid": 23492,
+   "n": "Starter Deck 17 BLUE Donquixote Doflamingo",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "ST18",
+   "gid": 23493,
+   "n": "Starter Deck 18 PURPLE Monkey.D.Luffy",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "ST19",
+   "gid": 23494,
+   "n": "Starter Deck 19 BLACK Smoker",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "ST20",
+   "gid": 23495,
+   "n": "Starter Deck 20 YELLOW Charlotte Katakuri",
+   "out": "2024-10-25",
+   "h": []
+  },
+  {
+   "id": "OP08",
+   "gid": 23462,
+   "n": "Two Legends",
+   "out": "2024-09-13",
+   "h": []
+  },
+  {
+   "id": "OP08PRE",
+   "gid": 23737,
+   "n": "Two Legends Release Event Cards",
+   "out": "2024-09-06",
+   "h": []
+  },
+  {
+   "id": "ST14",
+   "gid": 23489,
+   "n": "Starter Deck 14 3D2Y",
+   "out": "2024-08-16",
+   "h": []
+  },
+  {
+   "id": "OP07",
+   "gid": 23387,
+   "n": "500 Years in the Future",
+   "out": "2024-06-28",
+   "h": []
+  },
+  {
+   "id": "OP07PRE",
+   "gid": 23512,
+   "n": "500 Years in the Future Release Event Cards",
+   "out": "2024-06-21",
+   "h": []
+  },
+  {
+   "id": "EB01",
+   "gid": 23333,
+   "n": "Extra Booster Memorial Collection",
+   "out": "2024-05-03",
+   "h": []
+  },
+  {
+   "id": "ST13",
+   "gid": 23349,
+   "n": "Ultra Deck The Three Brothers",
+   "out": "2024-04-19",
+   "h": []
+  },
+  {
+   "id": "OP06",
+   "gid": 23272,
+   "n": "Wings of the Captain",
+   "out": "2024-03-15",
+   "h": []
+  },
+  {
+   "id": "ST12",
+   "gid": 23348,
+   "n": "Starter Deck 12 Zoro and Sanji",
+   "out": "2024-03-15",
+   "h": []
+  },
+  {
+   "id": "OP06PRE",
+   "gid": 23424,
+   "n": "Wings of the Captain Release Event Cards",
+   "out": "2024-03-08",
+   "h": []
+  },
+  {
+   "id": "ST11",
+   "gid": 23250,
+   "n": "Starter Deck 11 Uta",
+   "out": "2024-02-02",
+   "h": []
+  },
+  {
+   "id": "OP05",
+   "gid": 23213,
+   "n": "Awakening of the New Era",
+   "out": "2023-12-08",
+   "h": []
+  },
+  {
+   "id": "OP05ANN",
+   "gid": 23368,
+   "n": "Awakening of the New Era Release Event Cards (1st Anniversary Tournament)",
+   "out": "2023-12-08",
+   "h": []
+  },
+  {
+   "id": "ST10",
+   "gid": 23243,
+   "n": "Ultra Deck The Three Captains",
+   "out": "2023-11-10",
+   "h": []
+  },
+  {
+   "id": "OPCS",
+   "gid": 23304,
+   "n": "One Piece Collection Sets",
+   "out": "2023-11-03",
+   "h": []
+  },
+  {
+   "id": "OP04",
+   "gid": 23024,
+   "n": "Kingdoms of Intrigue",
+   "out": "2023-09-22",
+   "h": []
+  },
+  {
+   "id": "OP04PRE",
+   "gid": 23297,
+   "n": "Kingdoms of Intrigue Release Event Cards",
+   "out": "2023-09-15",
+   "h": []
+  },
+  {
+   "id": "ST08",
+   "gid": 22956,
+   "n": "Starter Deck 8 Monkey.D.Luffy",
+   "out": "2023-08-11",
+   "h": []
+  },
+  {
+   "id": "ST09",
+   "gid": 22957,
+   "n": "Starter Deck 9 Yamato",
+   "out": "2023-08-11",
+   "h": []
+  },
+  {
+   "id": "OP03",
+   "gid": 22890,
+   "n": "Pillars of Strength",
+   "out": "2023-06-30",
+   "h": []
+  },
+  {
+   "id": "OP03PRE",
+   "gid": 23232,
+   "n": "Pillars of Strength Release Event Cards",
+   "out": "2023-06-30",
+   "h": []
+  },
+  {
+   "id": "ST07",
+   "gid": 22930,
+   "n": "Starter Deck 7 Big Mom Pirates",
+   "out": "2023-06-30",
+   "h": []
+  },
+  {
+   "id": "OP02",
+   "gid": 17698,
+   "n": "Paramount War",
+   "out": "2023-03-10",
+   "h": []
+  },
+  {
+   "id": "ST06",
+   "gid": 17699,
+   "n": "Starter Deck 6 Absolute Justice",
+   "out": "2023-03-10",
+   "h": []
+  },
+  {
+   "id": "OP02PRE",
+   "gid": 22934,
+   "n": "Paramount War Release Event Cards",
+   "out": "2023-03-03",
+   "h": []
+  },
+  {
+   "id": "ST05",
+   "gid": 17687,
+   "n": "Starter Deck 5 Film Edition",
+   "out": "2023-02-03",
+   "h": []
+  },
+  {
+   "id": "OP01",
+   "gid": 3188,
+   "n": "Romance Dawn",
+   "out": "2022-12-02",
+   "h": []
+  },
+  {
+   "id": "ST01",
+   "gid": 3189,
+   "n": "Starter Deck 1 Straw Hat Crew",
+   "out": "2022-12-02",
+   "h": []
+  },
+  {
+   "id": "ST02",
+   "gid": 3191,
+   "n": "Starter Deck 2 Worst Generation",
+   "out": "2022-12-02",
+   "h": []
+  },
+  {
+   "id": "ST03",
+   "gid": 3192,
+   "n": "Starter Deck 3 The Seven Warlords of The Sea",
+   "out": "2022-12-02",
+   "h": []
+  },
+  {
+   "id": "ST04",
+   "gid": 3190,
+   "n": "Starter Deck 4 Animal Kingdom Pirates",
+   "out": "2022-12-02",
+   "h": []
+  },
+  {
+   "id": "OPPR",
+   "gid": 17675,
+   "n": "One Piece Promotion Cards",
+   "out": "2022-09-30",
+   "h": []
+  },
+  {
+   "id": "ST01PRE",
+   "gid": 17659,
+   "n": "Starter Deck 1 Straw Hat Crew (Super Pre-Release Edition)",
+   "out": "2022-09-30",
+   "h": []
+  },
+  {
+   "id": "ST02PRE",
+   "gid": 17658,
+   "n": "Starter Deck 2 Worst Generation (Super Pre-Release Edition)",
+   "out": "2022-09-30",
+   "h": []
+  },
+  {
+   "id": "ST03PRE",
+   "gid": 17660,
+   "n": "Starter Deck 3 The Seven Warlords of The Sea (Super Pre-Release Edition)",
+   "out": "2022-09-30",
+   "h": []
+  },
+  {
+   "id": "ST04PRE",
+   "gid": 17661,
+   "n": "Starter Deck 4 Animal Kingdom Pirates (Super Pre-Release Edition)",
+   "out": "2022-09-30",
+   "h": []
+  }
+ ],
+ "releases": [
+  {
+   "d": "2026-12-18",
+   "id": "ST-37",
+   "n": "The Desert Princess and the Pirates",
+   "t": "Starter Deck"
+  },
+  {
+   "d": "2026-12-18",
+   "id": "ST-38",
+   "n": "Baroque Works",
+   "t": "Starter Deck"
+  },
+  {
+   "d": "2027-01-29",
+   "id": "EB-06",
+   "n": "East Blue",
+   "t": "Extra Booster"
+  },
+  {
+   "d": "2027-03-05",
+   "id": "OP-19",
+   "n": "Come In, World",
+   "t": "Booster Pack"
+  },
+  {
+   "d": "2027-04-23",
+   "id": "PEB-01",
+   "n": "The Drawing of Your Dreams",
+   "t": "Premium Extra Booster"
+  }
+ ],
+ "extra": [
+  {
+   "id": "x15078",
+   "num": "OP15-078",
+   "n": "Mamaragan",
+   "r": "",
+   "m": 29.12,
+   "l": null
+  },
+  {
+   "id": "x05077",
+   "num": "OP05-077",
+   "n": "Gamma Knife",
+   "r": "",
+   "m": 0.26,
+   "l": null
+  }
+ ]
+}

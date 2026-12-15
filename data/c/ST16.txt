@@ -1,0 +1,18 @@
+545036||Starter Deck 16: GREEN Uta|
+545037||Starter Deck 16: GREEN Uta Display|
+545038||Starter Deck 16: GREEN Uta Display Case|
+580991|P-029|Bartolomeo|PR
+580992|P-057|Fleeting Lullaby|PR
+580993|P-058|Where the Wind Blows|PR
+580994|P-059|The World's Continuation|PR
+580995|P-060|Tot Musica|PR
+580996|P-061|Monkey.D.Luffy (P-061)|PR
+580997|ST11-001|Uta (ST11-001)|L
+580998|ST11-003|Backlight|C
+580999|ST11-004|New Genesis|SR
+581000|ST11-005|I'm invincible|C
+581001|ST16-001|Uta (ST16-001)|SR
+581002|ST16-002|Gordon|C
+581003|ST16-003|Charlotte Katakuri|C
+581004|ST16-004|Shanks|SR
+581005|ST16-005|Monkey.D.Luffy (ST16-005)|C

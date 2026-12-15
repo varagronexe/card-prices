@@ -1,0 +1,38 @@
+543595||Ultra Deck: The Three Brothers|
+543596||Ultra Deck: The Three Brothers Display|
+543597||Ultra Deck: The Three Brothers Display Case|
+543603|ST13-001|Sabo (001)|L
+543604|ST13-002|Portgas.D.Ace (002)|L
+543605|ST13-003|Monkey.D.Luffy (003)|L
+543606|ST13-004|Edward.Newgate|C
+543607|ST13-005|Emporio.Ivankov|R
+543608|ST13-006|Curly.Dadan|C
+543609|ST13-007|Sabo (007)|C
+543610|ST13-008|Sabo (008)|SR
+543611|ST13-009|Shanks|C
+543612|ST13-010|Portgas.D.Ace (010)|C
+543613|ST13-011|Portgas.D.Ace (011)|SR
+543614|ST13-012|Makino|C
+543615|ST13-013|Monkey.D.Garp|SR
+543616|ST13-014|Monkey.D.Luffy (014)|C
+543617|ST13-015|Monkey.D.Luffy (015)|SR
+543618|ST13-016|Yamato|C
+543619|ST13-017|Flame Dragon King|C
+543620|ST13-018|Gum-Gum Jet Spear|C
+543621|ST13-019|The Three Brothers' Bond|C
+543622|ST13-001|Sabo (001) (Parallel)|L
+543623|ST13-002|Portgas.D.Ace (002) (Parallel)|L
+543624|ST13-003|Monkey.D.Luffy (003) (Parallel)|L
+543625|ST13-004|Edward.Newgate (Parallel)|C
+543626|ST13-005|Emporio.Ivankov (Parallel)|R
+543627|ST13-006|Curly.Dadan (Parallel)|C
+543628|ST13-007|Sabo (007) (Parallel)|C
+543629|ST13-008|Sabo (008) (Parallel)|SR
+543630|ST13-009|Shanks (Parallel)|C
+543631|ST13-010|Portgas.D.Ace (010) (Parallel)|C
+543632|ST13-011|Portgas.D.Ace (011) (Parallel)|SR
+543633|ST13-012|Makino (Parallel)|C
+543634|ST13-013|Monkey.D.Garp (Parallel)|SR
+543635|ST13-014|Monkey.D.Luffy (014) (Parallel)|C
+543636|ST13-015|Monkey.D.Luffy (015) (Parallel)|SR
+543637|ST13-016|Yamato (Parallel)|C

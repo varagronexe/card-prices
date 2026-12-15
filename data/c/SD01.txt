@@ -1,0 +1,32 @@
+694893||Set Sail Deck Set|
+694894||Set Sail Deck Set Display|
+716428|OP16-001|Portgas.D.Ace (Ace Deck)|L
+716429|OP15-098|Monkey.D.Luffy (OP15-098) (Luffy Deck)|L
+716430|OP16-021|Moby Dick (Ace Deck)|R
+716431|OP16-015|Monkey.D.Luffy (OP16-015) (Ace Deck)|SR
+716432|OP05-106|Shura (Luffy Deck)|R
+716433|OP15-114|Wyper (Luffy Deck)|SR
+716434|OP15-116|Gum-Gum Golden Rifle (Luffy Deck)|R
+716518|ST15-003|Kingdew (Ace Deck)|C
+716628|OP15-113|Roronoa Zoro (Luffy Deck)|SR
+716634|OP15-103|Genbo (Luffy Deck)|C
+716653|OP05-113|Yama (Luffy Deck)|C
+716663|OP12-002|Edward.Newgate (OP12-002) (Ace Deck)|UC
+716665|OP12-103|Seto (Luffy Deck)|UC
+716666|OP16-002|Izo (Ace Deck)|UC
+716667|OP16-016|Ramba (Ace Deck)|C
+716668|OP16-014|Marco (Ace Deck)|R
+716669|OP15-109|Nico Robin (Luffy Deck)|R
+716670|OP15-107|Tony Tony.Chopper (Luffy Deck)|UC
+716725|OP16-003|Edward.Newgate (OP16-003) (Ace Deck)|SR
+716726|OP15-102|Gan.Fall (Luffy Deck)|R
+716727|OP05-117|Upper Yard (Luffy Deck)|UC
+716739|OP05-108|Nola (Luffy Deck)|C
+716741|OP16-010|Namule (Ace Deck)|UC
+716742|OP16-004|Curiel (Ace Deck)|C
+716743|OP16-005|Thatch (Ace Deck)|UC
+716744|OP15-108|Nami (Luffy Deck)|R
+721562|OP05-116|Hino Bird Zap (Luffy Deck)|C
+721563|OP16-007|Jozu (Ace Deck)|UC
+721564|OP16-017|LittleOars Jr. (Ace Deck)|R
+721565|OP16-011|Vista (Ace Deck)|R

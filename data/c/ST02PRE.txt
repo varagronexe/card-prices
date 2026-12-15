@@ -1,0 +1,19 @@
+408197||Super Pre-Release Starter Deck 2: Worst Generation|
+408957||Super Pre-Release Starter Deck 2: Worst Generation Display|
+415183|ST02-001|Eustass"Captain"Kid (001)|L
+415523|ST02-013|Eustass"Captain"Kid (013)|SR
+415805|ST02-009|Trafalgar Law|SR
+416054|ST02-014|X.Drake|C
+416218|ST02-002|Vito|C
+417066|ST02-003|Urouge|C
+417264|ST02-017|Straw Sword|C
+417462|ST02-008|Scratchmen Apoo|C
+418012|ST02-015|Scalpel|C
+418167|ST02-016|Repel|C
+418354|ST02-006|Koby|C
+418558|ST02-005|Killer|C
+418677|ST02-007|Jewelry Bonney|C
+418831|ST02-011|Heat|C
+419043|ST02-004|Capone"Gang"Bege|C
+419257|ST02-012|Bepo|C
+419415|ST02-010|Basil Hawkins|C

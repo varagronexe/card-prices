@@ -1,0 +1,76 @@
+575915|OP08-003|Twenty Doctors|C
+575916|OP08-004|Kuromarimo|C
+575917|OP08-005|Chess|C
+575918|OP08-009|Maria Onion Bear|C
+575919|OP08-011|Musshuru|C
+575920|OP08-017|I'd Never Shoot You!!!!|C
+575921|OP08-020|Drum Kingdom|C
+575922|OP08-025|Shishilian|C
+575923|OP08-026|Giovanni|C
+575924|OP08-027|Tristan|C
+575925|OP08-029|Pekoms|C
+575926|OP08-031|Miyagi|C
+575927|OP08-033|Roddy|C
+575928|OP08-035|BB|C
+575929|OP08-038|We Would Never Sell a Comrade to an Enemy!!!|C
+575930|OP08-041|Aphelandra|C
+575931|OP08-048|Sweetpea|C
+575932|OP08-049|Speed Jil|C
+575933|OP08-050|Namule|C
+575934|OP08-051|Buckin|C
+575935|OP08-054|You Can't Take Our King This Early in the Game.|C
+575936|OP08-056|Moby Dick|C
+575937|OP08-064|Charlotte Cracker|C
+575938|OP08-065|Charlotte Smoothie|C
+575939|OP08-068|Charlotte Perospero|C
+575940|OP08-070|Baron Tamago|C
+575941|OP08-071|Count Niwatori|C
+575942|OP08-072|Biscuit Warrior|C
+575943|OP08-073|Viscount Hiyoko|C
+575944|OP08-075|Candy Maiden|C
+575945|OP08-078|Ulti|C
+576437|OP08-081|Guernica|C
+576438|OP08-086|Ginrummy|C
+576439|OP08-089|Basil Hawkins|C
+576440|OP08-090|Hamlet|C
+576442|OP08-093|X.Drake|C
+576443|OP08-096|People's Dreams Don't Ever End!!|C
+576444|OP08-097|Heliceratops|C
+576445|OP08-099|Kalgara (099)|C
+576446|OP08-101|Charlotte Angel|C
+576447|OP08-104|Charlotte Poire|C
+576448|OP08-107|Nitro|C
+576449|OP08-108|Mont Blanc Cricket|C
+576450|OP08-113|S-Bear|C
+576451|OP08-116|Burn Bazooka|C
+576452|OP08-006|Chessmarimo|UC
+576453|OP08-010|Hiking Bear|UC
+576454|OP08-012|Lapins|UC
+576455|OP08-013|Robson|UC
+576456|OP08-019|Munch-Munch Mutation|UC
+576457|OP08-022|Inuarashi|UC
+576458|OP08-024|Concelot|UC
+576459|OP08-028|Nekomamushi|UC
+576460|OP08-032|Milky|UC
+576461|OP08-037|Garchu|UC
+576462|OP08-040|Atmos|UC
+576463|OP08-042|Edward Weevil|UC
+576464|OP08-044|Kingdew|UC
+576465|OP08-045|Thatch|UC
+576466|OP08-055|Phoenix Brand|UC
+576467|OP08-059|Alber|UC
+576468|OP08-061|Charlotte Oven|UC
+576469|OP08-062|Charlotte Katakuri (062)|UC
+576470|OP08-066|Charlotte Brulee|UC
+576471|OP08-076|It's to Die For|UC
+576472|OP08-083|Sheepshead|UC
+576473|OP08-085|Jinbe|UC
+576474|OP08-087|Scratchmen Apoo|UC
+576475|OP08-088|Duval|UC
+576476|OP08-095|Iron Body Fang Flash|UC
+576477|OP08-100|South Bird|UC
+576478|OP08-102|Charlotte Opera|UC
+576479|OP08-103|Charlotte Custard|UC
+576480|OP08-111|S-Shark|UC
+576481|OP08-117|Burn Blade|UC
+577144||Two Legends - Pre-Release Pack|

@@ -1,0 +1,108 @@
+594068||Extra Booster: Anime 25th Collection Pack|
+594069||Extra Booster: Anime 25th Collection Box|
+594070||Extra Booster: Anime 25th Collection Box Case|
+629086|EB01-001|Kouzuki Oden (SP)|L
+629087|EB01-021|Hannyabal (SP)|L
+629088|EB01-040|Kyros (SP)|L
+629089|EB02-001|Karoo|C
+629090|EB02-002|Sabo|R
+629091|EB02-003|Tony Tony.Chopper|R
+629092|EB02-003|Tony Tony.Chopper (Alternate Art)|R
+629093|EB02-004|Don Accino|C
+629094|EB02-005|Fake Straw Hat Crew|C
+629095|EB02-006|Yamato|SR
+629096|EB02-006|Yamato (Alternate Art)|SR
+629097|EB02-007|Cloven Rose Blizzard|C
+629098|EB02-008|The Peak|R
+629099|EB02-009|Thousand Sunny|C
+629100|EB02-010|Monkey.D.Luffy (010)|L
+629101|EB02-010|Monkey.D.Luffy (010) (Alternate Art)|L
+629102|EB02-011|Arlong|SR
+629103|EB02-011|Arlong (Alternate Art)|SR
+629104|EB02-012|Gaimon|C
+629105|EB02-013|Carrot|C
+629106|EB02-014|Sarfunkel|C
+629107|EB02-015|Jewelry Bonney|SR
+629108|EB02-015|Jewelry Bonney (Alternate Art)|SR
+629109|EB02-016|Chopperman|C
+629110|EB02-017|Nami|R
+629111|EB02-017|Nami (Alternate Art)|R
+629112|EB02-018|Buggy|R
+629113|EB02-019|Roronoa Zoro|R
+629114|EB02-020|We Are!|R
+629115|EB02-021|Gum-Gum Giant Pistol|C
+629116|EB02-022|Usopp|R
+629117|EB02-022|Usopp (Alternate Art)|R
+629118|EB02-023|Crocodile|C
+629119|EB02-024|Sogeking|C
+629120|EB02-025|Donquixote Rosinante|R
+629121|EB02-026|Nefeltari Vivi|SR
+629122|EB02-026|Nefeltari Vivi (Alternate Art)|SR
+629123|EB02-027|Vista|C
+629124|EB02-028|Portgas.D.Ace|R
+629125|EB02-029|Grandpa Ryu|C
+629126|EB02-030|And That's When Somebody Makes Fun of Their Friend's Dream!!!!|C
+629127|EB02-031|Hope|R
+629128|EB02-032|Iceburg|C
+629129|EB02-033|Klabautermann|C
+629130|EB02-034|Komei|C
+629131|EB02-035|Sanji & Pudding|SR
+629132|EB02-035|Sanji & Pudding (Alternate Art)|SR
+629133|EB02-036|Nico Robin|R
+629134|EB02-036|Nico Robin (Alternate Art)|R
+629135|EB02-037|Franky|R
+629136|EB02-038|Magellan|C
+629137|EB02-039|GERMA 66|C
+629138|EB02-040|BRAND NEW WORLD|R
+629139|EB02-041|Merry Go (041)|R
+629140|EB02-042|All-Hunt Grount|C
+629141|EB02-043|Jonathan|C
+629142|EB02-044|Sengoku|SR
+629143|EB02-044|Sengoku (Alternate Art)|SR
+629144|EB02-045|Trafalgar Law|SR
+629145|EB02-045|Trafalgar Law (Alternate Art)|SR
+629146|EB02-046|Hildon|C
+629147|EB02-047|Blueno|C
+629148|EB02-048|Brook|R
+629149|EB02-048|Brook (Alternate Art)|R
+629150|EB02-049|Monkey.D.Garp|R
+629151|EB02-050|Kokoro no Chizu|R
+629152|EB02-051|Three-Pace Hum Soul Notch Slash|C
+629153|EB02-052|Enel|SR
+629154|EB02-052|Enel (Alternate Art)|SR
+629155|EB02-053|Myskina Olga|C
+629156|EB02-054|Sanji|R
+629157|EB02-054|Sanji (Alternate Art)|R
+629158|EB02-055|Jinbe|R
+629159|EB02-056|Vegapunk|SR
+629160|EB02-056|Vegapunk (Alternate Art)|SR
+629161|EB02-057|Mad Treasure|C
+629162|EB02-058|UUUUUS!|R
+629163|EB02-059|Without Your Help I Can't Become the King of the Pirates!!!!|C
+629164|EB02-060|Merry Go (060)|C
+629165|EB02-061|Monkey.D.Luffy (061)|SEC
+629166|EB02-061|Monkey.D.Luffy (061) (Alternate Art)|SEC
+629167|EB02-061|Monkey.D.Luffy (061) (Manga)|SEC
+629168|OP05-001|Sabo (SP)|L
+629169|OP05-002|Belo Betty (SP)|L
+629170|OP05-022|Donquixote Rosinante (SP)|L
+629171|OP05-060|Monkey.D.Luffy (SP)|L
+629172|OP05-098|Enel (SP)|L
+629173|OP06-001|Uta (SP)|L
+629174|OP06-020|Hody Jones (SP)|L
+629175|OP06-021|Perona (SP)|L
+629176|OP06-022|Yamato (SP)|L
+629177|OP06-042|Vinsmoke Reiju (SP)|L
+629178|OP06-080|Gecko Moria (SP)|L
+629179|OP07-001|Monkey.D.Dragon (SP)|L
+629180|OP07-019|Jewelry Bonney (SP)|L
+629181|OP07-038|Boa Hancock (SP)|L
+629182|OP07-059|Foxy (SP)|L
+629183|OP07-079|Rob Lucci (SP)|L
+629184|OP07-097|Vegapunk (SP)|L
+629185|OP08-001|Tony Tony.Chopper (SP)|L
+629186|OP08-002|Marco (SP)|L
+629187|OP08-021|Carrot (SP)|L
+629188|OP08-057|King (SP)|L
+629189|OP08-058|Charlotte Pudding (SP)|L
+629190|OP08-098|Kalgara (SP)|L

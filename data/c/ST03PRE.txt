@@ -1,0 +1,19 @@
+411279||Super Pre-Release Starter Deck 3: The Seven Warlords of The Sea|
+412137||Super Pre-Release Starter Deck 3: The Seven Warlords of The Sea Display|
+419882|ST03-001|Crocodile (001)|L
+420103|ST03-003|Crocodile (003)|SR
+420317|ST03-009|Donquixote Doflamingo|SR
+420581|ST03-008|Trafalgar Law|C
+420715|ST03-016|Thrust Pad Cannon|C
+420908|ST03-007|Sentomaru|C
+421076|ST03-015|Sables|C
+421246|ST03-012|Pacifista|C
+421466|ST03-014|Marshall.D.Teach|C
+421695|ST03-017|Love-Love Mellow|C
+421875|ST03-006|Jinbe|C
+422032|ST03-004|Gecko Moria|C
+422215|ST03-002|Edward Weevil|C
+422377|ST03-005|Dracule Mihawk|C
+422584|ST03-011|Buggy|C
+422741|ST03-013|Boa Hancock|C
+422877|ST03-010|Bartholomew Kuma|C

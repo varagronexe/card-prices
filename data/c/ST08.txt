@@ -1,0 +1,18 @@
+502975||Starter Deck 8: Monkey.D.Luffy|
+502976||Starter Deck 8: Monkey.D.Luffy Display|
+502977||Starter Deck 8: Monkey.D.Luffy Display Case|
+503224|ST08-005|Shanks|SR
+503228|ST08-008|Higuma|C
+503229|ST08-004|Koby|C
+503230|ST08-002|Uta|SR
+503231|ST08-014|Gum-Gum Bell|C
+503232|ST08-007|Nefeltari Vivi|C
+503233|ST08-001|Monkey.D.Luffy (001)|L
+503234|ST08-006|Shirahoshi|C
+503235|ST08-015|Gum-Gum Pistol|C
+503236|ST08-011|Monkey.D.Luffy (011)|C
+503237|ST08-009|Makino|C
+503238|ST08-013|Mr.2.Bon.Kurei (Bentham)|C
+503239|ST08-012|Laboon|C
+503240|ST08-003|Gaimon|C
+503241|ST08-010|Monkey.D.Garp|C

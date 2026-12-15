@@ -1,0 +1,8 @@
+515294||Starter Deck 11: Uta|
+515296||Starter Deck 11: Uta Display|
+515297||Starter Deck 11: Uta Display Case|
+533879|ST11-001|Uta (001)|L
+533880|ST11-002|Uta (002)|SR
+533881|ST11-003|Backlight|C
+533882|ST11-004|New Genesis|SR
+533883|ST11-005|I'm invincible|C

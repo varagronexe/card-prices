@@ -1,0 +1,21 @@
+288221||Starter Deck 1: Straw Hat Crew|
+288222||Starter Deck 1: Straw Hat Crew Display|
+288225||Starter Decks 1-4 [Set of 4]|
+288228|ST01-001|Monkey.D.Luffy (001)|L
+288229|ST01-002|Usopp|C
+288230|ST01-003|Karoo|C
+288232|ST01-004|Sanji|C
+288234|ST01-005|Jinbe|C
+288235|ST01-006|Tony Tony.Chopper|C
+288236|ST01-007|Nami|C
+288237|ST01-008|Nico Robin|C
+288238|ST01-009|Nefeltari Vivi|C
+288239|ST01-010|Franky|C
+288240|ST01-011|Brook|C
+288241|ST01-012|Monkey.D.Luffy (012)|SR
+288242|ST01-013|Roronoa Zoro|SR
+288243|ST01-014|Guard Point|C
+288244|ST01-015|Gum-Gum Jet Pistol|C
+288245|ST01-016|Diable Jambe|C
+288246|ST01-017|Thousand Sunny|C
+549343||DON!! Card // Green Compass|DON!!

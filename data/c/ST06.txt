@@ -1,0 +1,20 @@
+455868||Starter Deck 6: Absolute Justice|
+455869||Starter Deck 6: Absolute Justice Display|
+480247||Starter Deck 6: Absolute Justice Display Case|
+485247|ST06-001|Sakazuki|L
+485248|ST06-002|Koby|C
+485250|ST06-004|Smoker|SR
+485251|ST06-010|Helmeppo|C
+485252|ST06-006|Tashigi|C
+485253|ST06-012|Monkey.D.Garp|SR
+485254|ST06-015|Great Eruption|C
+486320|ST06-003|Jango|C
+486321|ST06-005|Sengoku|C
+486322|ST06-007|Tsuru|C
+486323|ST06-008|Hina|C
+486324|ST06-009|Fullbody|C
+486326|ST06-011|Momonga|C
+486328|ST06-013|T-Bone|C
+486329|ST06-014|Shockwave|C
+486330|ST06-016|White Out|C
+486331|ST06-017|Navy HQ|C

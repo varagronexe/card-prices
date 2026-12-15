@@ -1,0 +1,21 @@
+502982||Ultra Deck: The Three Captains|
+502983||Ultra Deck: The Three Captains Display|
+502984||Ultra Deck: The Three Captains Display Case|
+525044|ST10-001|Trafalgar Law (001)|L
+525045|ST10-002|Monkey.D.Luffy (002)|L
+525046|ST10-003|Eustass"Captain"Kid (003)|L
+525047|ST10-004|Sanji|C
+525048|ST10-005|Jinbe|C
+525049|ST10-006|Monkey.D.Luffy (006)|SR
+525050|ST10-007|Killer|C
+525051|ST10-008|Shachi & Penguin|C
+525052|ST10-009|Jean Bart|C
+525053|ST10-010|Trafalgar Law (010)|SR
+525054|ST10-011|Heat|C
+525055|ST10-012|Bepo|C
+525057|ST10-013|Eustass"Captain"Kid (013)|SR
+525058|ST10-014|Wire|C
+525059|ST10-015|Gum-Gum Giant Sumo Slap|C
+525061|ST10-016|Gum-Gum Kong Gatling|C
+525064|ST10-017|Punk Vise|C
+527633||DON!! Card|DON!!

@@ -1,0 +1,20 @@
+455859||Starter Deck 5: Film Edition|
+455860||Starter Deck 5: Film Edition Display|
+477316|ST05-001|Shanks|L
+477317|ST05-004|Uta|SR
+477318|ST05-005|Carina|C
+477320|ST05-006|Gild Tesoro|C
+477321|ST05-008|Shiki|C
+477323|ST05-010|Zephyr|C
+477324|ST05-011|Douglas Bullet|SR
+477325|ST05-014|Buena Festa|C
+477326|ST05-017|Union Armada|C
+477332||Starter Deck 5: Film Edition Display Case|
+479844|ST05-002|Ain|C
+479845|ST05-003|Ann|C
+479846|ST05-007|Gordon|C
+479847|ST05-009|Scarlet|C
+479848|ST05-012|Baccarat|C
+479849|ST05-013|Bins|C
+479850|ST05-015|Dr. Indigo|C
+479851|ST05-016|Lion's Threat Imperial Earth Bind|C

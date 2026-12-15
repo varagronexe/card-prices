@@ -1,0 +1,17 @@
+545033||Starter Deck 15: RED Edward.Newgate|
+545034||Starter Deck 15: RED Edward.Newgate Display|
+545035||Starter Deck 15: RED Edward.Newgate Display Case|
+580976|OP02-001|Edward.Newgate (OP02-001)|L
+580977|OP02-008|Jozu|R
+580978|OP02-018|Marco|R
+580979|OP02-019|Rakuyo|UC
+580981|OP03-003|Izo|R
+580982|OP03-006|Speed Jil|C
+580983|OP03-007|Namule|C
+580985|OP03-010|Fossa|C
+580986|ST15-001|Atmos|C
+580987|ST15-002|Edward.Newgate (ST15-002)|SR
+580988|ST15-003|Kingdew|C
+580989|ST15-004|Thatch|C
+580990|ST15-005|Portgas.D.Ace|SR
+594381||Starter Decks 15-20 [Set of 6]|

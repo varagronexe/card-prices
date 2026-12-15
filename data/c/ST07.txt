@@ -1,0 +1,20 @@
+480236||Starter Deck 7: Big Mom Pirates|
+480240||Starter Deck 7: Big Mom Pirates Display|
+480241||Starter Deck 7: Big Mom Pirates Display Case|
+500128|ST07-001|Charlotte Linlin|L
+500129|ST07-002|Charlotte Anana|C
+500130|ST07-003|Charlotte Katakuri|SR
+500132|ST07-004|Charlotte Snack|C
+500134|ST07-005|Charlotte Daifuku|C
+500137|ST07-006|Charlotte Flampe|C
+500139|ST07-007|Charlotte Brulee|C
+500140|ST07-008|Charlotte Pudding|C
+500142|ST07-009|Charlotte Mont-d'Or|C
+500145|ST07-010|Charlotte Linlin (010)|SR
+500147|ST07-011|Zeus|C
+500149|ST07-012|Baron Tamago|C
+500150|ST07-013|Prometheus|C
+500151|ST07-014|Pekoms|C
+500152|ST07-015|Soul Pocus|C
+500153|ST07-016|Power Mochi|C
+500154|ST07-017|Queen Mama Chanter|C

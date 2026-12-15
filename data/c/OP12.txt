@@ -1,0 +1,165 @@
+628345||Legacy of the Master Booster Pack|
+628346||Legacy of the Master Booster Box|
+628347||Legacy of the Master Booster Box Case|
+628348||Double Pack Set Vol. 8|
+628349||Double Pack Set Vol. 8 Display|
+643723|OP12-001|Silvers Rayleigh|L
+643724|OP12-001|Silvers Rayleigh (Alternate Art)|L
+643725|OP12-002|Edward.Newgate|UC
+643726|OP12-003|Crocus|UC
+643727|OP12-004|Kouzuki Oden|UC
+643729|OP12-005|Shiki|C
+643730|OP12-006|Shakuyaku|R
+643731|OP12-007|Shanks (007)|C
+643732|OP12-008|Shanks (008)|R
+643733|OP12-008|Shanks (008) (Alternate Art)|R
+643734|OP12-009|Jinbe|R
+643735|OP12-010|Douglas Bullet|UC
+643736|OP12-011|Duval|C
+643737|OP12-012|Buggy (012)|C
+643738|OP12-013|Hatchan|C
+643739|OP12-014|Boa Hancock|SR
+643740|OP12-014|Boa Hancock (Alternate Art)|SR
+643741|OP12-015|Monkey.D.Luffy|SR
+643742|OP12-015|Monkey.D.Luffy (Alternate Art)|SR
+643743|OP12-016|To Never Doubt--That Is Power!|C
+643744|OP12-017|Color of Observation Haki|UC
+643745|OP12-018|Color of the Supreme King Haki|R
+643746|OP12-019|Color of Arms Haki|C
+643747|OP12-020|Roronoa Zoro (020)|L
+643748|OP12-020|Roronoa Zoro (020) (Alternate Art)|L
+643749|OP12-021|Ipponmatsu|C
+643750|OP12-022|Inuarashi|C
+643751|OP12-023|Kawamatsu|UC
+643752|OP12-024|Gyukimaru|C
+643753|OP12-025|Kin'emon|C
+643754|OP12-026|Kuina|UC
+643755|OP12-027|Koushirou|UC
+643756|OP12-028|Kouzuki Hiyori|R
+643757|OP12-029|Shimotsuki Kouzaburou|UC
+643758|OP12-030|Dracule Mihawk|SR
+643759|OP12-030|Dracule Mihawk (Alternate Art)|SR
+643760|OP12-031|Tashigi|R
+643761|OP12-031|Tashigi (Alternate Art)|R
+643762|OP12-032|Nekomamushi|UC
+643763|OP12-033|Helmeppo|C
+643764|OP12-034|Perona|SR
+643765|OP12-034|Perona (Alternate Art)|SR
+643766|OP12-035|Morgan|C
+643767|OP12-036|Roronoa Zoro (036)|C
+643768|OP12-037|Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game|R
+643769|OP12-037|Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game (Alternate Art)|R
+643770|OP12-038|Two-Sword Style Rashomon|C
+643771|OP12-039|Luffy Is the Man Who Will Become the King of Pirates!!!|R
+643772|OP12-040|Kuzan (040)|L
+643773|OP12-040|Kuzan (040) (Alternate Art)|L
+643774|OP12-041|Sanji (041)|L
+643775|OP12-041|Sanji (041) (Alternate Art)|L
+643776|OP12-042|Alvida|C
+643777|OP12-043|Kuzan (043)|R
+643778|OP12-043|Kuzan (043) (Alternate Art)|R
+643779|OP12-044|Sakazuki|R
+643780|OP12-045|Jango|C
+643781|OP12-046|Zephyr(Navy)|C
+643782|OP12-047|Sengoku|R
+643783|OP12-048|Donquixote Rosinante (048)|C
+643784|OP12-049|Buggy (049)|UC
+643785|OP12-050|Jaguar.D.Saul|UC
+643786|OP12-051|Hina|UC
+643787|OP12-052|Fullbody|C
+643788|OP12-053|Borsalino|R
+643789|OP12-054|Marshall.D.Teach|C
+643790|OP12-055|Mohji & Cabaji|UC
+643791|OP12-056|Monkey.D.Garp|SR
+643792|OP12-056|Monkey.D.Garp (Alternate Art)|SR
+643793|OP12-057|Ice Block Pheasant Peck|C
+643794|OP12-058|I Will Make Whitebeard the King of the Pirates|C
+643795|OP12-059|Concasser|UC
+643796|OP12-060|Boeuf Burst|R
+643797|OP12-060|Boeuf Burst (Alternate Art)|R
+643798|OP12-061|Donquixote Rosinante (061)|L
+643799|OP12-061|Donquixote Rosinante (061) (Alternate Art)|L
+643800|OP12-062|Vinsmoke Sora|R
+643801|OP12-063|Vinsmoke Reiju|SR
+643802|OP12-063|Vinsmoke Reiju (Alternate Art)|SR
+643803|OP12-064|Vergo|C
+643804|OP12-065|Emporio.Ivankov (065)|UC
+643805|OP12-066|Carne|C
+643806|OP12-067|Carmen|C
+643807|OP12-068|Gin|UC
+643808|OP12-069|Crocodile|C
+643809|OP12-070|Sanji (070)|R
+643810|OP12-070|Sanji (070) (Alternate Art)|R
+643811|OP12-071|Charlotte Pudding|R
+643812|OP12-072|Zeff|UC
+643813|OP12-073|Trafalgar Law (073)|SR
+643814|OP12-073|Trafalgar Law (073) (Alternate Art)|SR
+643815|OP12-074|Patty|C
+643816|OP12-075|Ms. All Sunday|C
+643817|OP12-076|Monet|UC
+643818|OP12-077|The "Extinguishes All Sound Created by Your Influence" Technique|C
+643819|OP12-078|Brochette Blow|UC
+643820|OP12-079|Luffy Is the Man Who Will Be King of the Pirates!!!|R
+643821|OP12-080|Baratie|C
+643822|OP12-081|Koala (081)|L
+643823|OP12-081|Koala (081) (Alternate Art)|L
+643824|OP12-082|Issho|C
+643825|OP12-083|Inazuma|UC
+643826|OP12-084|Emporio.Ivankov (084)|UC
+643827|OP12-085|Karasu|C
+643828|OP12-086|Koala (086)|R
+643829|OP12-086|Koala (086) (Alternate Art)|R
+643830|OP12-087|Nico Robin|SR
+643831|OP12-087|Nico Robin (Alternate Art)|SR
+643832|OP12-088|Bastille|C
+643833|OP12-089|Hack|R
+643834|OP12-090|Belo Betty|C
+643835|OP12-091|Poker|C
+643836|OP12-092|Mizerka|UC
+643837|OP12-093|Morley|UC
+643838|OP12-094|Monkey.D.Dragon|SR
+643839|OP12-094|Monkey.D.Dragon (Alternate Art)|SR
+643840|OP12-095|Lindbergh|C
+643841|OP12-096|Ursa Shock|C
+643842|OP12-097|Captains Assembled|R
+643843|OP12-098|Hair Removal Fist|UC
+643844|OP12-099|Kalgara|R
+643845|OP12-100|Sabo|R
+643846|OP12-101|Jewelry Bonney (101)|C
+643847|OP12-102|Shirahoshi|SR
+643848|OP12-102|Shirahoshi (Alternate Art)|SR
+643849|OP12-103|Seto|UC
+643850|OP12-104|Sentomaru|C
+643851|OP12-105|Trafalgar Lammy|C
+643852|OP12-106|Trafalgar Law (106)|UC
+643853|OP12-107|Donquixote Doflamingo|R
+643854|OP12-108|Donquixote Rosinante (108)|R
+643855|OP12-108|Donquixote Rosinante (108) (Alternate Art)|R
+643856|OP12-109|Pacifista|C
+643857|OP12-110|Buffalo|C
+643858|OP12-111|Baby 5 (111)|C
+643859|OP12-112|Baby 5 (112)|R
+643860|OP12-113|Roronoa Zoro (113)|UC
+643861|OP12-114|Wyper|UC
+643862|OP12-115|I Love You!!|UC
+643863|OP12-116|We'll Ring the Bell Waiting for You!!|C
+643864|OP12-117|Slam Gibson|R
+643865|OP12-118|Jewelry Bonney (118)|SEC
+643866|OP12-118|Jewelry Bonney (118) (Alternate Art)|SEC
+643867|OP12-118|Jewelry Bonney (118) (Manga)|SEC
+643868|OP12-119|Bartholomew Kuma|SEC
+643869|OP12-119|Bartholomew Kuma (Alternate Art)|SEC
+644882|OP10-063|Vinsmoke Sanji (TR)|TR
+646563|OP09-013|Yasopp (SP)|R
+646564|OP09-037|Lim (SP)|SR
+646565|OP06-050|Tashigi (SP)|R
+646566|ST18-004|Zoro-Juurou (SP)|SR
+646567|OP10-082|Kuzan (SP)|SR
+646571|ST13-011|Portgas.D.Ace (SP)|SR
+646572|OP09-093|Marshall.D.Teach (SP) (Silver)|SR
+646573|OP09-093|Marshall.D.Teach (SP) (Gold)|SR
+646574||DON!! Card (Alternate Art)|DON!!
+650645||Legacy of the Master - Sleeved Booster Pack|
+651174||DON!! Card (2Y) (Double Pack Set Vol. 8)|DON!!
+651175||DON!! Card (3D) (Double Pack Set Vol. 8)|DON!!
+651980||Special DON!! Card Pack DP-08|

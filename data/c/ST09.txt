@@ -1,0 +1,18 @@
+502978||Starter Deck 9: Yamato|
+502979||Starter Deck 9: Yamato Display|
+502980||Starter Deck 9: Yamato Display Case|
+503523|ST09-001|Yamato (001)|L
+503538|ST09-010|Portgas.D.Ace|SR
+503654|ST09-005|Kouzuki Oden|SR
+504454|ST09-011|Monkey.D.Luffy|C
+504455|ST09-008|Shimotsuki Ushimaru|C
+504456|ST09-006|Kouzuki Momonosuke|C
+504457|ST09-002|Uzuki Tempura|C
+504458|ST09-015|Thunder Bagua|C
+504459|ST09-007|Shinobu|C
+504460|ST09-009|Fugetsu Omusubi|C
+504461|ST09-012|Yamato (012)|C
+504462|ST09-013|Yamato (013)|C
+504463|ST09-014|Narikabura Arrow|C
+504464|ST09-003|Ulti|C
+504465|ST09-004|Kaido|C

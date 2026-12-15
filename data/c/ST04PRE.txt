@@ -1,0 +1,19 @@
+422137||Super Pre-Release Starter Deck 4: Animal Kingdom Pirates|
+422760||Super Pre-Release Starter Deck 4: Animal Kingdom Pirates Display|
+422935|ST04-001|Kaido (001)|L
+423105|ST04-002|Ulti|C
+423447|ST04-003|Kaido (003)|SR
+423659|ST04-004|King|SR
+423955|ST04-005|Queen|C
+424177|ST04-006|Sasaki|C
+424674|ST04-007|Sheepshead|C
+424960|ST04-008|Jack|C
+425175|ST04-009|Ginrummy|C
+425374|ST04-010|Who's.Who|C
+425673|ST04-011|Black Maria|C
+425858|ST04-012|Page One|C
+426012|ST04-013|X.Drake|C
+426237|ST04-014|Lead Performer "Disaster"|C
+426501|ST04-015|Brachio Bomber|C
+426897|ST04-016|Blast Breath|C
+427223|ST04-017|Onigashima Island|C

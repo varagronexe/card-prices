@@ -1,0 +1,76 @@
+649244||Legacy of the Master - Release Event Pack|
+649248|OP12-116|We'll Ring the Bell Waiting for You!!|C
+649250|OP12-111|Baby 5 (111)|C
+649251|OP12-110|Buffalo|C
+649252|OP12-109|Pacifista|C
+649253|OP12-105|Trafalgar Lammy|C
+649254|OP12-104|Sentomaru|C
+649255|OP12-101|Jewelry Bonney (101)|C
+649256|OP12-096|Ursa Shock|C
+649257|OP12-095|Lindbergh|C
+649258|OP12-091|Poker|C
+649259|OP12-090|Belo Betty|C
+649260|OP12-088|Bastille|C
+649261|OP12-085|Karasu|C
+649262|OP12-082|Issho|C
+649263|OP12-080|Baratie|C
+649264|OP12-077|The "Extinguishes All Sound Created by Your Influence" Technique|C
+649265|OP12-075|Ms. All Sunday|C
+649266|OP12-074|Patty|C
+649267|OP12-069|Crocodile|C
+649268|OP12-067|Carmen|C
+649269|OP12-066|Carne|C
+649270|OP12-064|Vergo|C
+649271|OP12-058|I Will Make Whitebeard the King of the Pirates|C
+649272|OP12-057|Ice Block Pheasant Peck|C
+649273|OP12-054|Marshall.D.Teach|C
+649274|OP12-052|Fullbody|C
+649275|OP12-048|Donquixote Rosinante (048)|C
+649276|OP12-046|Zephyr(Navy)|C
+649277|OP12-045|Jango|C
+649278|OP12-042|Alvida|C
+649279|OP12-038|Two-Sword Style Rashomon|C
+649280|OP12-036|Roronoa Zoro (036)|C
+649281|OP12-035|Morgan|C
+649282|OP12-033|Helmeppo|C
+649284|OP12-025|Kin'emon|C
+649285|OP12-024|Gyukimaru|C
+649286|OP12-022|Inuarashi|C
+649287|OP12-021|Ipponmatsu|C
+649288|OP12-019|Color of Arms Haki|C
+649289|OP12-016|To Never Doubt--That Is Power!|C
+649290|OP12-013|Hatchan|C
+649291|OP12-012|Buggy (012)|C
+649292|OP12-011|Duval|C
+649293|OP12-007|Shanks (007)|C
+649294|OP12-005|Shiki|C
+649296|OP12-002|Edward.Newgate|UC
+649297|OP12-003|Crocus|UC
+649298|OP12-004|Kouzuki Oden|UC
+649299|OP12-010|Douglas Bullet|UC
+649300|OP12-017|Color of Observation Haki|UC
+649301|OP12-023|Kawamatsu|UC
+649303|OP12-026|Kuina|UC
+649304|OP12-027|Koushirou|UC
+649305|OP12-029|Shimotsuki Kouzaburou|UC
+649306|OP12-032|Nekomamushi|UC
+649307|OP12-049|Buggy (049)|UC
+649308|OP12-050|Jaguar.D.Saul|UC
+649309|OP12-051|Hina|UC
+649310|OP12-055|Mohji & Cabaji|UC
+649311|OP12-059|Concasser|UC
+649312|OP12-065|Emporio.Ivankov (065)|UC
+649313|OP12-068|Gin|UC
+649314|OP12-072|Zeff|UC
+649315|OP12-076|Monet|UC
+649316|OP12-078|Brochette Blow|UC
+649317|OP12-083|Inazuma|UC
+649318|OP12-084|Emporio.Ivankov (084)|UC
+649319|OP12-092|Mizerka|UC
+649320|OP12-093|Morley|UC
+649321|OP12-098|Hair Removal Fist|UC
+649322|OP12-103|Seto|UC
+649323|OP12-106|Trafalgar Law (106)|UC
+649324|OP12-113|Roronoa Zoro (113)|UC
+649325|OP12-114|Wyper|UC
+649326|OP12-115|I Love You!!|UC

@@ -1,0 +1,33 @@
+628448||Starter Deck 22: Ace & Newgate|
+628449||Starter Deck 22: Ace & Newgate Display|
+647683|ST22-001|Ace & Newgate|L
+647684|ST22-001|Ace & Newgate (Parallel)|L
+647685|ST22-002|Izo|SR
+647686|ST22-002|Izo (Parallel)|SR
+647687|ST22-003|Edward.Newgate|C
+647688|ST22-003|Edward.Newgate (Parallel)|C
+647689|ST22-004|Elmy|C
+647690|ST22-004|Elmy (Parallel)|C
+647691|ST22-005|Kouzuki Oden|SR
+647692|ST22-005|Kouzuki Oden (Parallel)|SR
+647693|ST22-006|Jozu|C
+647694|ST22-006|Jozu (Parallel)|C
+647695|ST22-007|Squard|C
+647696|ST22-007|Squard (Parallel)|C
+647697|ST22-008|Decalvan Brothers|C
+647698|ST22-008|Decalvan Brothers (Parallel)|C
+647699|ST22-009|Vista|C
+647700|ST22-009|Vista (Parallel)|C
+647701|ST22-010|Portgas.D.Ace|C
+647702|ST22-010|Portgas.D.Ace (Parallel)|C
+647703|ST22-011|Whitey Bay|C
+647704|ST22-011|Whitey Bay (Parallel)|C
+647705|ST22-012|Marco|C
+647706|ST22-012|Marco (Parallel)|C
+647707|ST22-013|LittleOars Jr.|C
+647708|ST22-013|LittleOars Jr. (Parallel)|C
+647709|ST22-014|A.O.|C
+647710|ST22-014|A.O. (Parallel)|C
+647711|ST22-015|I Am Whitebeard!!|C
+647712|ST22-016|Take That Back!! Take Back What You Said!!|C
+647713|ST22-017|Fire Fist|C

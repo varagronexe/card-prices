@@ -1,0 +1,13 @@
+545039||Starter Deck 17: BLUE Donquixote Doflamingo|
+545040||Starter Deck 17: BLUE Donquixote Doflamingo Display|
+545041||Starter Deck 17: BLUE Donquixote Doflamingo Display Case|
+581006|OP01-060|Donquixote Doflamingo (OP01-060)|L
+581007|OP01-073|Donquixote Doflamingo (OP01-073)|R
+581009|OP02-054|Gecko Moria (OP02-054)|C
+581010|OP02-057|Bartholomew Kuma|UC
+581011|P-030|Jinbe|PR
+581016|ST17-001|Crocodile|C
+581017|ST17-002|Trafalgar Law (ST17-002)|SR
+581018|ST17-003|Buggy|C
+581019|ST17-004|Boa Hancock|SR
+581020|ST17-005|Marshall.D.Teach|C

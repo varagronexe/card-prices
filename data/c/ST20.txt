@@ -1,0 +1,14 @@
+545048||Starter Deck 20: YELLOW Charlotte Katakuri|
+545049||Starter Deck 20: YELLOW Charlotte Katakuri Display|
+545050||Starter Deck 20: YELLOW Charlotte Katakuri Display Case|
+581051|OP03-099|Charlotte Katakuri (OP03-099)|L
+581052|OP03-106|Charlotte Opera|C
+581053|OP03-107|Charlotte Galette|C
+581054|OP03-110|Charlotte Smoothie|R
+581055|OP03-112|Charlotte Pudding (OP03-112)|R
+581059|ST07-005|Charlotte Daifuku|C
+581061|ST20-001|Charlotte Katakuri (ST20-001)|SR
+581062|ST20-002|Charlotte Cracker|C
+581063|ST20-003|Charlotte Brulee|C
+581064|ST20-004|Charlotte Pudding (ST20-004)|C
+581065|ST20-005|Charlotte Linlin|SR
