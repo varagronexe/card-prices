@@ -1550,5 +1550,8 @@
 735320|OP12-118|Jewelry Bonney (Gift Collection -ONE PIECE Heroines- Set)|SEC
 735328||DON!! Card (World United) (Usopp)|DON!!
 735329||DON!! Card (World United) (Nami)|DON!!
+738747|OP14-083|Ms. Wednesday (ST37 - ST38 Release Event Participation Pack)|UC
+738764|OP14-083|Ms. Wednesday (ST37 - ST38 Release Event Winner Pack)|UC
+738819|EB03-006|Nami (ST37 - ST38 Release Event Participation Pack)|R
 738956||Regional Participation Pack 2026 Vol. 2|
 738958|OP16-079|Yamato (Official Playmat Limited Edition Vol.6)|L

@@ -1,6 +1,6 @@
 735362||Starter Deck 37: The Desert Princess and the Pirates|
 735363||Starter Deck 37: The Desert Princess and the Pirates Display|
-738535|ST37-001|Monkey.D.Luffy|L
+738535|ST37-001|Monkey.D.Luffy (001)|L
 738536|ST37-002|Usopp|C
 738537|ST37-003|Sanji|C
 738538|ST37-004|Tony Tony.Chopper|C
@@ -17,3 +17,20 @@
 738549|ST37-015|You're the One Who's a Minnow!!!|C
 738550|ST37-016|You Still Don't Get It!!|C
 738551|ST37-017|I'm Gonna Defeat You!!!|C
+739356|ST37-001|Monkey.D.Luffy (001) (Alternate Art)|L
+739357|ST37-002|Usopp (Full Art)|C
+739358|ST37-003|Sanji (Full Art)|C
+739359|ST37-004|Tony Tony.Chopper (Full Art)|C
+739360|ST37-005|Nami (Full Art)|C
+739361|ST37-006|Portgas.D.Ace (Full Art)|C
+739362|ST37-007|Monkey.D.Luffy (007) (Full Art)|SR
+739363|ST37-008|Roronoa Zoro (Full Art)|C
+739364|ST37-009|Igaram (Full Art)|C
+739365|ST37-010|Koza (Full Art)|C
+739366|ST37-011|Smoker (Full Art)|C
+739367|ST37-012|Chaka & Pell (Full Art)|C
+739369|ST37-013|Nefeltari Vivi & Karoo (Full Art)|SR
+739370|ST37-014|Eyelashes (Full Art)|C
+739371|ST37-015|You're the One Who's a Minnow!!! (Parallel)|C
+739372|ST37-016|You Still Don't Get It!! (Parallel)|C
+739373|ST37-017|I'm Gonna Defeat You!!! (Parallel)|C

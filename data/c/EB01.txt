@@ -81,3 +81,4 @@
 544600|EB01-060|Did Someone Say...Kami?|C
 544601|EB01-061|Mr.2.Bon.Kurei (Bentham)|SEC
 544602|EB01-061|Mr.2.Bon.Kurei (Bentham) (Alternate Art)|SEC
+739387|EB01-037|Mr. 9 (Full Art)|C
