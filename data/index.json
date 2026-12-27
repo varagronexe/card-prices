@@ -12,7 +12,8 @@
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-26"
  ],
  "sets": [
   {
@@ -722,6 +723,13 @@
    "gid": 17661,
    "n": "Starter Deck 4 Animal Kingdom Pirates (Super Pre-Release Edition)",
    "out": "2022-09-30",
+   "h": []
+  },
+  {
+   "id": "EB06",
+   "gid": 24946,
+   "n": "Extra Booster East Blue",
+   "out": "2027-01-29",
    "h": []
   }
  ],
